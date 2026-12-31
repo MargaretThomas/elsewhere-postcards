@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+
+# Linux file managers
+.directory
+
+# Editor swap and backup files
+*.swp
+*.swo
+*~
