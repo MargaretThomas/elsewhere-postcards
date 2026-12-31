@@ -267,7 +267,7 @@
   }
 
   // Preserve the full description in the data/search index; show a short excerpt.
-  function excerpt(value, limit = 120) {
+  function excerpt(value, limit = 350) {
     const description = text(value).replace(/\s+/g, " ");
     if (description.length <= limit) return description;
     const prefix = description.slice(0, limit);
