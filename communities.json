@@ -3,9 +3,9 @@
   "directory": {
     "name": "Elsewhere",
     "description": "A serendipitous directory of communities, gatherings and useful ecosystems. Discover somewhere new.",
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-31",
     "defaultOrder": "shuffle",
-    "relationshipMeaning": "Suggested related interests and discovery paths; no partnership, endorsement or overlapping membership is implied.",
+    "relationshipMeaning": "Reciprocal, manually curated discovery paths based on shared interests, complementary activities or formats; no partnership, endorsement or overlapping membership is implied.",
     "verificationMeaning": "A publicly accessible source was found or checked on lastVerified. It does not guarantee current activity, upcoming events, eligibility or availability. Confirm details with the organiser.",
     "displayPolicy": "Render only communities. Drafts and archives are retained for curation and must not appear in the default public directory. Do not store private notes, contacts, or restricted invitation links in a hosted JSON file."
   },
@@ -14,6 +14,11 @@
       "id": "technology",
       "label": "Technology",
       "color": "#7795A6"
+    },
+    {
+      "id": "design",
+      "label": "Design, UI/UX & product",
+      "color": "#9483AF"
     },
     {
       "id": "entrepreneurship",
@@ -76,15 +81,17 @@
       "cost": "unknown",
       "access": "check_requirements",
       "status": "listed",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-31",
       "sourceUrls": [
         "https://www.meetup.com/cape-town-ms-dev-user-group/",
         "https://cptmsdug.dev/contact.html"
       ],
       "relatedCommunityIds": [
         "cape-town-software-development-meetup",
-        "levelup-za",
-        "tech-leadership-meetup"
+        "developer-user-group",
+        "aws-user-group-cape-town",
+        "gdg-cape-town",
+        "levelup-za"
       ],
       "note": null
     },
@@ -116,15 +123,19 @@
       "cost": "unknown",
       "access": "check_requirements",
       "status": "listed",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-31",
       "sourceUrls": [
         "https://www.meetup.com/cape-town-software-development-meetup/"
       ],
       "relatedCommunityIds": [
-        "ai-tinkerers-cape-town",
         "cptmsdug",
-        "interledger-open-payment-hackathons",
-        "offerzen-community"
+        "developer-user-group",
+        "offerzen-community",
+        "cape-town-future-tech-collective",
+        "gdg-cape-town",
+        "recurse-center",
+        "levelup-za",
+        "wordpress-cape-town"
       ],
       "note": null
     },
@@ -156,14 +167,17 @@
       "cost": "unknown",
       "access": "check_requirements",
       "status": "listed",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-31",
       "sourceUrls": [
         "https://www.meetup.com/tech-leadership-meetup/"
       ],
       "relatedCommunityIds": [
-        "code-and",
-        "cptmsdug",
-        "uct-gsb-allan-gray-centre"
+        "connective-community-events",
+        "scrum-user-group-south-africa",
+        "cape-town-product-meetup",
+        "uct-gsb-allan-gray-centre",
+        "offerzen-community",
+        "table-view-toastmasters"
       ],
       "note": null
     },
@@ -196,16 +210,19 @@
       "cost": "unknown",
       "access": "check_requirements",
       "status": "listed",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-31",
       "sourceUrls": [
         "https://cape-town.aitinkerers.org/",
         "https://cape-town.aitinkerers.org/?tab=community"
       ],
       "relatedCommunityIds": [
-        "cape-town-software-development-meetup",
-        "indie-hackers-cape-town",
+        "the-ai-collective-south-africa",
+        "claude-community",
+        "codex-community-events",
+        "build-club",
         "levelup-za",
-        "makers-founders-ct"
+        "cape-town-future-tech-collective",
+        "spacexsi-community"
       ],
       "note": "Check the event page for registration and any selection criteria."
     },
@@ -237,13 +254,17 @@
       "cost": "unknown",
       "access": "check_requirements",
       "status": "listed",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-31",
       "sourceUrls": [
         "https://www.meetup.com/levelup-za-software-developers/",
         "https://www.meetup.com/levelup-za-software-developers/events/317550506/"
       ],
       "relatedCommunityIds": [
         "ai-tinkerers-cape-town",
+        "cape-town-software-development-meetup",
+        "lekker-tech",
+        "developer-user-group",
+        "zatech",
         "cptmsdug",
         "offerzen-community"
       ],
@@ -277,16 +298,18 @@
       "cost": "unknown",
       "access": "check_requirements",
       "status": "listed",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-31",
       "sourceUrls": [
         "https://www.girlcode.co.za/",
         "https://www.girlcode.co.za/about-us"
       ],
       "relatedCommunityIds": [
+        "ladies-that-code",
         "code-and",
-        "offerzen-community",
+        "sip-and-cloud-tech",
+        "freecodecamp-community",
         "uvu-africa",
-        "womhub-cape-town"
+        "injini-edtech-ecosystem"
       ],
       "note": "Eligibility, fees and formats depend on the programme."
     },
@@ -318,15 +341,17 @@
       "cost": "unknown",
       "access": "check_requirements",
       "status": "listed",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-31",
       "sourceUrls": [
         "https://www.code-and.co.za/"
       ],
       "relatedCommunityIds": [
+        "ladies-that-code",
         "girlcode",
         "offerzen-community",
-        "tech-leadership-meetup",
-        "womhub-cape-town"
+        "womhub-cape-town",
+        "connective-community-events",
+        "lekker-tech"
       ],
       "note": null
     },
@@ -358,16 +383,17 @@
       "cost": "unknown",
       "access": "check_requirements",
       "status": "listed",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-31",
       "sourceUrls": [
         "https://webflow-community.offerzen.com/",
         "https://docs.offerzen.com/en/articles/5744627-how-does-offerzen-source-developers"
       ],
       "relatedCommunityIds": [
         "cape-town-software-development-meetup",
+        "developer-user-group",
+        "levelup-za",
         "code-and",
-        "girlcode",
-        "levelup-za"
+        "tech-leadership-meetup"
       ],
       "note": "OfferZen also runs a job marketplace; this listing links to its community resources."
     },
@@ -400,14 +426,16 @@
       "cost": "unknown",
       "access": "check_requirements",
       "status": "listed",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-31",
       "sourceUrls": [
         "https://www.meetup.com/lean-startup-coffee/"
       ],
       "relatedCommunityIds": [
+        "indie-hackers-cape-town",
         "makers-founders-ct",
+        "founders-and-friends",
         "wills-green-walk",
-        "zatech"
+        "the-founder-collab"
       ],
       "note": "The Meetup group lists upcoming online sessions. RSVP through Meetup and use the current event's meeting instructions."
     },
@@ -431,29 +459,31 @@
         "scope": "local"
       },
       "format": "in_person",
-      "platform": "Website",
+      "platform": "Meetup",
       "link": {
-        "url": "https://ihct.co.za/",
-        "label": "Explore community"
+        "url": "https://www.meetup.com/indie-hackers-cape-town/",
+        "label": "Visit Meetup group"
       },
       "frequency": null,
       "cost": "varies",
       "access": "check_requirements",
       "status": "listed",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-31",
       "sourceUrls": [
-        "https://ihct.co.za/",
         "https://www.meetup.com/indie-hackers-cape-town/",
+        "https://ihct.co.za/",
         "https://www.linkedin.com/company/indie-hackers-cape-town/"
       ],
       "relatedCommunityIds": [
-        "ai-tinkerers-cape-town",
-        "innovation-city",
-        "lean-startup-coffee",
         "makers-founders-ct",
-        "startup-club-za"
+        "lean-startup-coffee",
+        "the-creator-club-cape-town",
+        "lovable-community",
+        "candid-collab",
+        "innovation-city",
+        "founders-and-friends"
       ],
-      "note": null
+      "note": "The public Meetup group lists event history and registration details; the official ihct.co.za website remains an additional source."
     },
     {
       "id": "makers-founders-ct",
@@ -484,16 +514,19 @@
       "cost": "unknown",
       "access": "check_requirements",
       "status": "listed",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-31",
       "sourceUrls": [
         "https://www.meetup.com/makers-founders-ct/",
         "https://www.meetup.com/makers-founders-ct/events/317130453/"
       ],
       "relatedCommunityIds": [
-        "designers-unite-cape-town",
-        "joburg-writers-collective",
+        "indie-hackers-cape-town",
+        "sloane-connect-cape-town",
+        "focusmate",
+        "founders-and-friends",
+        "the-creator-club-cape-town",
         "lean-startup-coffee",
-        "wills-green-walk"
+        "candid-collab"
       ],
       "note": "Usual venue: Workshop17 Watershed, V&A Waterfront, Cape Town. Check the next event for dates, venue and any costs."
     },
@@ -526,16 +559,19 @@
       "cost": "unknown",
       "access": "check_requirements",
       "status": "listed",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-31",
       "sourceUrls": [
-        "https://startupclubza.com/"
+        "https://startupclubza.com/",
+        "https://www.quicket.co.za/organisers/54218-startup-club-za"
       ],
       "relatedCommunityIds": [
         "22-on-sloane",
+        "darkies-in-tech",
+        "the-founder-collab",
+        "startup-grind-cape-town",
         "dazzle-angels",
-        "indie-hackers-cape-town",
-        "innovation-city",
-        "lean-startup-coffee"
+        "unicorn-embassy",
+        "the-lekker-network"
       ],
       "note": null
     },
@@ -567,14 +603,15 @@
       "cost": "unknown",
       "access": "application_or_contact",
       "status": "listed",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-31",
       "sourceUrls": [
         "https://www.dazzleangels.com/"
       ],
       "relatedCommunityIds": [
+        "womhub-cape-town",
         "22-on-sloane",
         "startup-club-za",
-        "womhub-cape-town"
+        "darkies-in-tech"
       ],
       "note": "An investment organisation and founder resource, not a drop-in meetup or open-membership community. Funding is subject to its criteria."
     },
@@ -607,16 +644,17 @@
       "cost": "varies",
       "access": "check_requirements",
       "status": "listed",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-31",
       "sourceUrls": [
         "https://www.innovationcity.co.za/",
         "https://www.innovationcity.co.za/memberships"
       ],
       "relatedCommunityIds": [
-        "indie-hackers-cape-town",
         "sloane-connect-cape-town",
-        "startup-club-za",
-        "uvu-africa"
+        "22-on-sloane",
+        "startup-grind-cape-town",
+        "founders-and-friends",
+        "indie-hackers-cape-town"
       ],
       "note": "Some services and events may require payment or membership."
     },
@@ -642,22 +680,24 @@
       "format": "hybrid",
       "platform": "Website",
       "link": {
-        "url": "https://uvuafrica.com/",
+        "url": "https://uvuafrica.org/",
         "label": "Explore ecosystem"
       },
       "frequency": null,
       "cost": "unknown",
       "access": "check_requirements",
       "status": "listed",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-31",
       "sourceUrls": [
+        "https://uvuafrica.org/",
         "https://uvuafrica.com/"
       ],
       "relatedCommunityIds": [
-        "22-on-sloane",
         "girlcode",
-        "innovation-city",
-        "interledger-open-payment-hackathons"
+        "sip-and-cloud-tech",
+        "injini-edtech-ecosystem",
+        "22-on-sloane",
+        "darkies-in-tech"
       ],
       "note": "Programme eligibility and access vary."
     },
@@ -683,23 +723,26 @@
       "format": "hybrid",
       "platform": "Website",
       "link": {
-        "url": "https://www.22onsloane.co/events/",
+        "url": "https://www.22onsloane.co/events-at-22-on-sloane/",
         "label": "Explore events"
       },
       "frequency": null,
       "cost": "unknown",
       "access": "check_requirements",
       "status": "listed",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-31",
       "sourceUrls": [
+        "https://www.22onsloane.co/events-at-22-on-sloane/",
         "https://www.22onsloane.co/events/",
         "https://www.22onsloane.co/sloane-connect-22-on-sloane-cape-town-hub/"
       ],
       "relatedCommunityIds": [
-        "dazzle-angels",
         "sloane-connect-cape-town",
         "startup-club-za",
         "uvu-africa",
+        "innovation-city",
+        "injini-edtech-ecosystem",
+        "dazzle-angels",
         "womhub-cape-town"
       ],
       "note": "Check individual programme and event requirements."
@@ -732,14 +775,15 @@
       "cost": "unknown",
       "access": "registration",
       "status": "listed",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-31",
       "sourceUrls": [
         "https://www.22onsloane.co/sloane-connect-22-on-sloane-cape-town-hub/"
       ],
       "relatedCommunityIds": [
+        "makers-founders-ct",
         "22-on-sloane",
         "innovation-city",
-        "makers-founders-ct",
+        "focusmate",
         "shut-up-and-write-cape-town"
       ],
       "note": "Check the linked organiser page for the current sign-up form, availability and any costs."
@@ -772,16 +816,17 @@
       "cost": "varies",
       "access": "check_requirements",
       "status": "listed",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-31",
       "sourceUrls": [
         "https://www.womhub.com/cape-town-hub.html",
         "https://www.womhub.com/womhub-spaces.html"
       ],
       "relatedCommunityIds": [
-        "22-on-sloane",
-        "code-and",
         "dazzle-angels",
-        "girlcode",
+        "code-and",
+        "darkies-in-tech",
+        "22-on-sloane",
+        "socially-gathering",
         "uct-gsb-allan-gray-centre"
       ],
       "note": "Workspace access, programme eligibility and event costs vary."
@@ -815,13 +860,17 @@
       "cost": "unknown",
       "access": "check_requirements",
       "status": "listed",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-31",
       "sourceUrls": [
         "https://www.gsb.uct.ac.za/allan-gray-centre/"
       ],
       "relatedCommunityIds": [
         "tech-leadership-meetup",
-        "womhub-cape-town"
+        "table-view-toastmasters",
+        "connective-community-events",
+        "womhub-cape-town",
+        "philosophy-cafe-online",
+        "scrum-user-group-south-africa"
       ],
       "note": "An academic centre rather than an open social group. Check the centre for public events or programmes."
     },
@@ -838,10 +887,10 @@
         "curiosity"
       ],
       "location": {
-        "city": "Cape Town",
-        "region": "Western Cape",
+        "city": null,
+        "region": null,
         "country": "South Africa",
-        "scope": "local"
+        "scope": "national"
       },
       "format": "in_person",
       "platform": "Website",
@@ -853,15 +902,21 @@
       "cost": "varies",
       "access": "check_requirements",
       "status": "listed",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-31",
       "sourceUrls": [
         "https://www.lekkerchats.com/",
-        "https://www.meetup.com/lekkerchats/"
+        "https://www.meetup.com/lekkerchats/",
+        "https://www.meetup.com/lekkerchats-joburg/"
       ],
       "relatedCommunityIds": [
-        "shut-up-and-write-cape-town"
+        "philosophy-cafe-online",
+        "polyglot-club",
+        "wizards-game-room",
+        "cape-town-silent-book-club",
+        "full-circle-community",
+        "table-view-toastmasters"
       ],
-      "note": null
+      "note": "The official website lists Cape Town and Johannesburg chapters, with the latter also advertising events in Pretoria. Use the local Meetup group for upcoming gatherings."
     },
     {
       "id": "shut-up-and-write-cape-town",
@@ -891,14 +946,16 @@
       "cost": "free",
       "access": "check_requirements",
       "status": "listed",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-31",
       "sourceUrls": [
         "https://www.shutupwrite.com/groups",
         "https://www.shutupwrite.com/series/id2xc52imXnJ/id2xc52kotRJ"
       ],
       "relatedCommunityIds": [
-        "lekker-chats",
-        "makers-founders-ct",
+        "shut-up-and-write-online",
+        "joburg-writers-collective",
+        "cape-town-silent-book-club",
+        "focusmate",
         "sloane-connect-cape-town"
       ],
       "note": "The session is free; venue purchases or travel may cost extra."
@@ -932,14 +989,16 @@
       "cost": "unknown",
       "access": "check_requirements",
       "status": "listed",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-31",
       "sourceUrls": [
         "https://www.meetup.com/ladies-that-code/"
       ],
       "relatedCommunityIds": [
-        "developer-user-group",
-        "south-africa-digital-accessibility-meetup",
-        "zatech"
+        "girlcode",
+        "code-and",
+        "freecodecamp-community",
+        "frontend-mentor",
+        "south-africa-digital-accessibility-meetup"
       ],
       "note": "Recent listed sessions were online. The group welcomes learners of any age or skill level; check its event calendar for the next session."
     },
@@ -973,12 +1032,16 @@
       "cost": "unknown",
       "access": "check_requirements",
       "status": "listed",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-31",
       "sourceUrls": [
         "https://www.meetup.com/joburg-writers-collective/"
       ],
       "relatedCommunityIds": [
-        "makers-founders-ct"
+        "shut-up-and-write-cape-town",
+        "shut-up-and-write-online",
+        "jozi-silent-book-club",
+        "focusmate",
+        "write-the-docs"
       ],
       "note": "The group is based in Johannesburg and currently advertises online writing sprints. Join through Meetup for the relevant session details."
     },
@@ -1015,17 +1078,15 @@
       "lastVerified": "2026-12-31",
       "sourceUrls": [
         "https://zatech.co.za/",
-        "https://www.meetup.com/zatech/"
+        "https://www.meetup.com/zatech/",
+        "https://wiki.zatech.co.za/faqs/howtoinvite/"
       ],
       "relatedCommunityIds": [
-        "aws-user-group-cape-town",
-        "cape-town-future-tech-collective",
-        "developer-user-group",
-        "ladies-that-code",
-        "lean-startup-coffee",
-        "south-africa-digital-accessibility-meetup",
         "lekker-tech",
-        "mind-the-product"
+        "developer-user-group",
+        "levelup-za",
+        "aws-user-group-cape-town",
+        "fedsa"
       ],
       "note": "Most discussion takes place on Slack. Membership is free and invite-only to reduce spam; follow the official website’s public email-based request process. The Meetup group is retained as an additional event source."
     },
@@ -1058,22 +1119,23 @@
       "cost": "unknown",
       "access": "check_requirements",
       "status": "listed",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-31",
       "sourceUrls": [
         "https://www.meetup.com/cape-town-ftc/"
       ],
       "relatedCommunityIds": [
-        "aws-user-group-cape-town",
-        "designers-unite-cape-town",
+        "ai-tinkerers-cape-town",
+        "the-ai-collective-south-africa",
+        "cape-town-software-development-meetup",
         "developer-user-group",
-        "zatech"
+        "sip-and-cloud-tech"
       ],
       "note": "Hosted by Kurtosys; recent gatherings were held at its Claremont office. Confirm the venue and date on the event listing."
     },
     {
       "id": "designers-unite-cape-town",
       "name": "Designers Unite Cape Town Community",
-      "category": "creative",
+      "category": "design",
       "type": "community",
       "description": "A relaxed gathering for Cape Town's creative and technology ecosystem, bringing together designers, product professionals, illustrators and animators to discuss their work and discover opportunities to collaborate.",
       "tags": [
@@ -1101,14 +1163,17 @@
       "cost": "unknown",
       "access": "check_requirements",
       "status": "listed",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-31",
       "sourceUrls": [
         "https://www.meetup.com/designers-unite-cape-town/"
       ],
       "relatedCommunityIds": [
-        "cape-town-future-tech-collective",
-        "makers-founders-ct",
-        "south-africa-digital-accessibility-meetup"
+        "ux-south-africa",
+        "design-buddies",
+        "south-africa-digital-accessibility-meetup",
+        "the-creator-club-cape-town",
+        "cape-town-product-meetup",
+        "fedsa"
       ],
       "note": "Formerly the Cape Town Dribbble Community. Run by Isoflow, with Workshop17 Watershed at the V&A Waterfront as its longstanding venue partner."
     },
@@ -1141,22 +1206,27 @@
       "cost": "unknown",
       "access": "check_requirements",
       "status": "listed",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-31",
       "sourceUrls": [
         "https://www.meetup.com/developerug/"
       ],
       "relatedCommunityIds": [
-        "aws-user-group-cape-town",
+        "cape-town-software-development-meetup",
+        "cptmsdug",
+        "zatech",
+        "lekker-tech",
+        "scrum-user-group-south-africa",
+        "levelup-za",
+        "offerzen-community",
         "cape-town-future-tech-collective",
-        "ladies-that-code",
-        "zatech"
+        "recurse-center"
       ],
       "note": "Meetings are predominantly online, with occasional hybrid gatherings. People outside Johannesburg can participate remotely."
     },
     {
       "id": "south-africa-digital-accessibility-meetup",
       "name": "South Africa Digital Accessibility Meetup",
-      "category": "technology",
+      "category": "design",
       "type": "community",
       "description": "A community for people interested in making digital experiences more accessible, including developers, designers, UX specialists and anyone curious about digital inclusion. Activities include talks, workshops and discussions about accessibility practices.",
       "tags": [
@@ -1183,14 +1253,18 @@
       "cost": "unknown",
       "access": "check_requirements",
       "status": "listed",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-31",
       "sourceUrls": [
         "https://www.meetup.com/south-africa-digital-accessibility-meetup/"
       ],
       "relatedCommunityIds": [
+        "ux-south-africa",
+        "fedsa",
         "designers-unite-cape-town",
+        "design-buddies",
+        "write-the-docs",
         "ladies-that-code",
-        "zatech"
+        "injini-edtech-ecosystem"
       ],
       "note": "Recent listed events were online; check the calendar for future sessions."
     },
@@ -1225,13 +1299,16 @@
       "cost": "free",
       "access": "registration",
       "status": "listed",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-31",
       "sourceUrls": [
         "https://www.meetup.com/aws-cpt/"
       ],
       "relatedCommunityIds": [
-        "cape-town-future-tech-collective",
-        "developer-user-group",
+        "gdg-cape-town",
+        "gdg-cloud-durban",
+        "sip-and-cloud-tech",
+        "cptmsdug",
+        "datatalks-club",
         "zatech"
       ],
       "note": "Events are free, but registration is required for entry. Welcomes beginners, students, career switchers and experienced cloud practitioners."
@@ -1267,15 +1344,18 @@
       "cost": "unknown",
       "access": "check_requirements",
       "status": "listed",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-31",
       "sourceUrls": [
         "https://za.linkedin.com/in/willgreen",
         "https://willgreen.substack.com/p/100-walks-with-africas-entrepreneurial",
         "https://www.linkedin.com/posts/willgreen_wgw-community-capetown-activity-7462749440617971712-kVCG"
       ],
       "relatedCommunityIds": [
+        "founders-running-club",
+        "founders-and-friends",
+        "meridian-hiking-club",
         "lean-startup-coffee",
-        "makers-founders-ct"
+        "running-late-club"
       ],
       "note": "Usual location: Lion's Head, Cape Town. Confirm the next walk and current meeting instructions with the organiser. The older publicly advertised registration shortlink could not be independently verified, so this listing links to the organiser's public updates instead."
     },
@@ -1298,10 +1378,10 @@
         "scope": "local"
       },
       "format": "in_person",
-      "platform": "Instagram",
+      "platform": "Website",
       "link": {
-        "url": "https://www.instagram.com/cptsilentbookclub",
-        "label": "View gatherings"
+        "url": "https://linktr.ee/cptsilentbookclub",
+        "label": "View official community links"
       },
       "frequency": "Recurring gatherings, often on weekends",
       "cost": "free",
@@ -1309,17 +1389,20 @@
       "status": "listed",
       "lastVerified": "2026-12-31",
       "sourceUrls": [
+        "https://linktr.ee/cptsilentbookclub",
         "https://www.instagram.com/cptsilentbookclub",
         "https://cptsilentbookclub.substack.com/",
-        "https://linktr.ee/cptsilentbookclub",
         "https://www.capetown.travel/make-your-circle-bigger-in-cape-town/"
       ],
       "relatedCommunityIds": [
         "jozi-silent-book-club",
         "shut-up-and-write-cape-town",
-        "lekker-chats"
+        "shut-up-and-write-online",
+        "lekker-chats",
+        "full-circle-community",
+        "wizards-game-room"
       ],
-      "note": "Events are free; venue purchases or travel may cost extra. Instagram access was not independently verified; see the organiser’s Substack for gatherings."
+      "note": "Events are free; venue purchases or travel may cost extra. The organiser’s public Linktree connects to Instagram and Substack for gatherings."
     },
     {
       "id": "jozi-silent-book-club",
@@ -1353,14 +1436,17 @@
       "sourceUrls": [
         "https://www.instagram.com/jozisilentbookclub",
         "https://whatsonincapetown.com/event/jozi-silent-book-club/",
-        "https://silentbook.club/blogs/events/johannesburg-south-africa-jozi-silent-book-club"
+        "https://silentbook.club/blogs/events/johannesburg-south-africa-jozi-silent-book-club",
+        "https://whatsoninjoburg.com/event/jozi-silent-book-club/"
       ],
       "relatedCommunityIds": [
         "cape-town-silent-book-club",
         "joburg-writers-collective",
-        "shut-up-and-write-online"
+        "shut-up-and-write-online",
+        "johannesburg-hiking-club",
+        "philosophy-cafe-online"
       ],
-      "note": "Check current gathering dates and RSVP instructions with the organiser. Instagram and the chapter page could not be opened directly; details were corroborated by a public event directory."
+      "note": "Check the organiser’s Instagram for current locations and RSVP instructions. The local public event directory confirms the club; Instagram could not be opened by the automated web checker."
     },
     {
       "id": "gdg-cape-town",
@@ -1397,8 +1483,10 @@
       ],
       "relatedCommunityIds": [
         "gdg-cloud-durban",
-        "cptmsdug",
         "aws-user-group-cape-town",
+        "cptmsdug",
+        "fedsa",
+        "sip-and-cloud-tech",
         "cape-town-software-development-meetup"
       ],
       "note": "Activities are generally free; confirm registration and format for each event."
@@ -1440,14 +1528,16 @@
         "gdg-cape-town",
         "aws-user-group-cape-town",
         "datatalks-club",
-        "zatech"
+        "the-ai-collective-south-africa",
+        "sip-and-cloud-tech",
+        "hugging-face-discord-community"
       ],
       "note": "Check chapter announcements for event dates, venues, costs and registration."
     },
     {
       "id": "ux-south-africa",
       "name": "UX South Africa",
-      "category": "creative",
+      "category": "design",
       "type": "community",
       "description": "A South African design community connecting people through user experience discussions, professional events and shared industry insights.",
       "tags": [
@@ -1479,10 +1569,12 @@
         "https://uxsouthafrica.com/events"
       ],
       "relatedCommunityIds": [
-        "fedsa",
         "designers-unite-cape-town",
         "south-africa-digital-accessibility-meetup",
-        "frontend-mentor"
+        "design-buddies",
+        "cape-town-product-meetup",
+        "fedsa",
+        "mind-the-product"
       ],
       "note": "Online and in-person events are listed on the events page. The supplied About URL could not be opened directly; the public events page was checked. Check individual ticket prices."
     },
@@ -1508,7 +1600,7 @@
       "format": "hybrid",
       "platform": "LinkedIn",
       "link": {
-        "url": "https://www.linkedin.com/company/fedsa-community/home/",
+        "url": "https://za.linkedin.com/company/fedsa-community",
         "label": "Explore community"
       },
       "frequency": null,
@@ -1517,18 +1609,22 @@
       "status": "listed",
       "lastVerified": "2026-12-31",
       "sourceUrls": [
+        "https://za.linkedin.com/company/fedsa-community",
         "https://www.linkedin.com/company/fedsa-community/home/",
         "https://www.linkedin.com/company/fedsa-community",
         "https://fedsa.org/"
       ],
       "relatedCommunityIds": [
-        "ux-south-africa",
-        "designers-unite-cape-town",
         "south-africa-digital-accessibility-meetup",
+        "ux-south-africa",
         "frontend-mentor",
-        "wordpress-cape-town"
+        "wordpress-cape-town",
+        "designers-unite-cape-town",
+        "zatech",
+        "gdg-cape-town",
+        "the-odin-project"
       ],
-      "note": "The supplied LinkedIn home URL could not be opened directly; the public organisation profile and website confirm the community. Check announcements for event formats and access."
+      "note": "The public LinkedIn organisation profile and website describe the community. Check announcements for formats, dates and access."
     },
     {
       "id": "wordpress-cape-town",
@@ -1565,8 +1661,9 @@
       ],
       "relatedCommunityIds": [
         "fedsa",
-        "gdg-cape-town",
-        "designers-unite-cape-town",
+        "frontend-mentor",
+        "the-odin-project",
+        "write-the-docs",
         "cape-town-software-development-meetup"
       ],
       "note": null
@@ -1593,7 +1690,7 @@
       "format": "in_person",
       "platform": "Website",
       "link": {
-        "url": "https://cleanc.co.za/events/",
+        "url": "https://cleanc.co.za/",
         "label": "Find a beach cleanup"
       },
       "frequency": "Most regular beach cleanups take place on the first Saturday of each month",
@@ -1602,14 +1699,16 @@
       "status": "listed",
       "lastVerified": "2026-12-31",
       "sourceUrls": [
+        "https://cleanc.co.za/",
         "https://cleanc.co.za/events/",
-        "https://cleanc.co.za/beach-clean-up/",
-        "https://cleanc.co.za/"
+        "https://cleanc.co.za/beach-clean-up/"
       ],
       "relatedCommunityIds": [
+        "meridian-hiking-club",
+        "parkrun",
         "running-late-club",
-        "wills-green-walk",
-        "lekker-chats"
+        "full-circle-community",
+        "socially-gathering"
       ],
       "note": "Locations include Blouberg, Big Bay, Melkbosstrand and other coastal areas. Check the latest event details before attending."
     },
@@ -1648,11 +1747,15 @@
         "https://www.capetown.travel/make-your-circle-bigger-in-cape-town/"
       ],
       "relatedCommunityIds": [
-        "clean-c",
+        "parkrun",
+        "founders-running-club",
+        "meridian-hiking-club",
         "wills-green-walk",
-        "lekker-chats"
+        "socially-gathering",
+        "clean-c",
+        "wizards-game-room"
       ],
-      "note": "Check club announcements for the latest routes, meeting points and participation costs."
+      "note": "This listing focuses on the Cape Town chapter. The official website also lists Amsterdam and Dublin chapters; confirm local run schedules and participation details."
     },
     {
       "id": "table-view-toastmasters",
@@ -1687,10 +1790,11 @@
         "https://www.toastmasters.org/Find-a-Club/01052145-tableviewtoastmastersclub"
       ],
       "relatedCommunityIds": [
+        "polyglot-club",
         "lekker-chats",
-        "tech-leadership-meetup",
         "uct-gsb-allan-gray-centre",
-        "polyglot-club"
+        "tech-leadership-meetup",
+        "philosophy-cafe-online"
       ],
       "note": "The official listing allows online attendance. Free guest visits are advertised; membership fees may apply. Confirm the next venue and format."
     },
@@ -1728,6 +1832,7 @@
       ],
       "relatedCommunityIds": [
         "lekker-chats",
+        "full-circle-community",
         "cape-town-silent-book-club",
         "running-late-club"
       ],
@@ -1767,9 +1872,11 @@
       ],
       "relatedCommunityIds": [
         "lekker-chats",
-        "table-view-toastmasters",
         "polyglot-club",
-        "cape-town-silent-book-club"
+        "table-view-toastmasters",
+        "openai-forum",
+        "uct-gsb-allan-gray-centre",
+        "jozi-silent-book-club"
       ],
       "note": "Check each event for language, time zone, registration and any fees."
     },
@@ -1811,7 +1918,9 @@
         "shut-up-and-write-cape-town",
         "joburg-writers-collective",
         "focusmate",
-        "cape-town-silent-book-club"
+        "cape-town-silent-book-club",
+        "write-the-docs",
+        "jozi-silent-book-club"
       ],
       "note": null
     },
@@ -1850,9 +1959,10 @@
         "https://polyglotclub.com/help/polyglot-club/free"
       ],
       "relatedCommunityIds": [
+        "lekker-chats",
         "philosophy-cafe-online",
         "table-view-toastmasters",
-        "lekker-chats"
+        "focusmate"
       ],
       "note": "Core language exchange features are free; some events or optional membership benefits may cost money. Online and local in-person options vary."
     },
@@ -1893,7 +2003,12 @@
       "relatedCommunityIds": [
         "shut-up-and-write-online",
         "makers-founders-ct",
-        "sloane-connect-cape-town"
+        "sloane-connect-cape-town",
+        "founder-nation",
+        "recurse-center",
+        "shut-up-and-write-cape-town",
+        "joburg-writers-collective",
+        "polyglot-club"
       ],
       "note": "Up to three free sessions per week are advertised, with paid options for more sessions. Camera participation is required. This is paired coworking rather than a recurring group meetup."
     },
@@ -1933,9 +2048,11 @@
         "https://www.recurse.com/faq"
       ],
       "relatedCommunityIds": [
-        "datatalks-club",
-        "the-odin-project",
         "freecodecamp-community",
+        "the-odin-project",
+        "datatalks-club",
+        "focusmate",
+        "developer-user-group",
         "cape-town-software-development-meetup"
       ],
       "note": "Application required. Participants can attend in New York or remotely. The retreat requires programming experience and a substantial full-time commitment during core hours; travel and living costs are separate."
@@ -1976,10 +2093,11 @@
         "https://datatalks.club/about"
       ],
       "relatedCommunityIds": [
-        "gdg-cape-town",
+        "hugging-face-discord-community",
         "gdg-cloud-durban",
+        "aws-user-group-cape-town",
         "recurse-center",
-        "freecodecamp-community"
+        "the-ai-collective-south-africa"
       ],
       "note": "Courses and community access are free; optional computing resources may incur external costs."
     },
@@ -2020,9 +2138,11 @@
       ],
       "relatedCommunityIds": [
         "fedsa",
-        "ux-south-africa",
         "the-odin-project",
-        "freecodecamp-community"
+        "freecodecamp-community",
+        "design-buddies",
+        "wordpress-cape-town",
+        "ladies-that-code"
       ],
       "note": "Community access and some challenges are free; premium challenges and features are available."
     },
@@ -2061,9 +2181,10 @@
         "https://www.theodinproject.com/community"
       ],
       "relatedCommunityIds": [
-        "frontend-mentor",
         "freecodecamp-community",
+        "frontend-mentor",
         "recurse-center",
+        "wordpress-cape-town",
         "fedsa"
       ],
       "note": null
@@ -2107,11 +2228,13 @@
       "relatedCommunityIds": [
         "the-odin-project",
         "frontend-mentor",
-        "datatalks-club",
-        "recurse-center"
+        "recurse-center",
+        "ladies-that-code",
+        "write-the-docs",
+        "girlcode"
       ],
       "note": null
-    }, 
+    },
     {
       "id": "founders-and-friends",
       "name": "Founders & Friends",
@@ -2147,9 +2270,14 @@
         "https://founders-friends.com/"
       ],
       "relatedCommunityIds": [
-        "makers-founders-ct",
+        "lean-startup-coffee",
+        "indie-hackers-cape-town",
         "founders-running-club",
         "startup-grind-cape-town",
+        "the-founder-collab",
+        "makers-founders-ct",
+        "innovation-city",
+        "wills-green-walk",
         "the-creator-club-cape-town"
       ],
       "note": "Check the event calendar for dates, locations, registration and costs."
@@ -2189,10 +2317,12 @@
         "https://foundersrc.com/communities"
       ],
       "relatedCommunityIds": [
-        "founders-and-friends",
+        "wills-green-walk",
         "running-late-club",
         "parkrun",
-        "wills-green-walk"
+        "founders-and-friends",
+        "meridian-hiking-club",
+        "johannesburg-hiking-club"
       ],
       "note": "Cape Town is among the listed chapters. Confirm each local chapter’s meeting schedule, pace and access requirements."
     },
@@ -2218,7 +2348,7 @@
       "format": "in_person",
       "platform": "Luma",
       "link": {
-        "url": "https://luma.com/thecreatorclubcapetown",
+        "url": "https://luma.com/thecreatorclubcapetown?k=c",
         "label": "View gatherings"
       },
       "frequency": null,
@@ -2227,14 +2357,17 @@
       "status": "listed",
       "lastVerified": "2026-12-31",
       "sourceUrls": [
+        "https://luma.com/thecreatorclubcapetown?k=c",
         "https://luma.com/thecreatorclubcapetown",
         "https://luma.com/ljba224b"
       ],
       "relatedCommunityIds": [
-        "founders-and-friends",
-        "makers-founders-ct",
         "designers-unite-cape-town",
-        "candid-collab"
+        "candid-collab",
+        "makers-founders-ct",
+        "indie-hackers-cape-town",
+        "founders-and-friends",
+        "lovable-community"
       ],
       "note": "The launch gathering was ticketed; check the calendar for future events and prices."
     },
@@ -2274,7 +2407,8 @@
         "socially-gathering",
         "cape-town-silent-book-club",
         "lekker-chats",
-        "parkrun"
+        "wizards-game-room",
+        "clean-c"
       ],
       "note": "Check the organiser’s calendar for new events, participation requirements and ticket prices."
     },
@@ -2315,10 +2449,13 @@
         "https://luma.com/claudecommunity"
       ],
       "relatedCommunityIds": [
+        "codex-community-events",
+        "spacexsi-community",
+        "build-club",
         "ai-tinkerers-cape-town",
         "the-ai-collective-south-africa",
-        "build-club",
-        "datatalks-club"
+        "openai-forum",
+        "hugging-face-discord-community"
       ],
       "note": "Public events and ambassador programmes have different participation requirements. Confirm event format and any fees."
     },
@@ -2358,16 +2495,17 @@
       ],
       "relatedCommunityIds": [
         "the-creator-club-cape-town",
-        "founders-and-friends",
+        "indie-hackers-cape-town",
         "founder-nation",
-        "lean-startup-coffee"
+        "the-founder-collab",
+        "makers-founders-ct"
       ],
       "note": "Has hosted events in Century City and offers online community support. Some groups require approval; check individual events and services for costs."
     },
     {
       "id": "design-buddies",
       "name": "Design Buddies",
-      "category": "creative",
+      "category": "design",
       "type": "community",
       "description": "An international design community offering peer feedback, design challenges, learning programmes, events and opportunities to meet fellow designers.",
       "tags": [
@@ -2402,8 +2540,10 @@
       "relatedCommunityIds": [
         "designers-unite-cape-town",
         "ux-south-africa",
+        "south-africa-digital-accessibility-meetup",
         "frontend-mentor",
-        "cape-town-product-meetup"
+        "mind-the-product",
+        "lovable-community"
       ],
       "note": "Community programmes are advertised as free; separate coaching or other optional services may have fees."
     },
@@ -2445,8 +2585,9 @@
       "relatedCommunityIds": [
         "founder-nation",
         "startup-grind-cape-town",
-        "founders-and-friends",
-        "the-founder-collab"
+        "the-founder-collab",
+        "startup-club-za",
+        "the-lekker-network"
       ],
       "note": "Community membership is advertised as free and requires an application; pitching and some gatherings are selectively curated."
     },
@@ -2487,6 +2628,7 @@
         "unicorn-embassy",
         "candid-collab",
         "the-founder-collab",
+        "focusmate",
         "startup-grind-cape-town"
       ],
       "note": "In-person gatherings are advertised in London, alongside online sessions. The event calendar advertises a free first-time option; check ongoing membership and event access."
@@ -2525,10 +2667,12 @@
         "https://luma.com/buildercommunityanz"
       ],
       "relatedCommunityIds": [
+        "codex-community-events",
         "claude-community",
+        "lovable-community",
         "ai-tinkerers-cape-town",
-        "the-ai-collective-south-africa",
-        "datatalks-club"
+        "hugging-face-discord-community",
+        "spacexsi-community"
       ],
       "note": "Activities include local and online events; some events are ticketed. Check local availability."
     },
@@ -2554,7 +2698,7 @@
       "format": "in_person",
       "platform": "LinkedIn",
       "link": {
-        "url": "https://www.linkedin.com/company/the-ai-collective-south-africa/home/",
+        "url": "https://za.linkedin.com/company/the-ai-collective-south-africa",
         "label": "Explore chapter"
       },
       "frequency": null,
@@ -2563,15 +2707,19 @@
       "status": "listed",
       "lastVerified": "2026-12-31",
       "sourceUrls": [
-        "https://www.linkedin.com/company/the-ai-collective-south-africa/home/",
         "https://za.linkedin.com/company/the-ai-collective-south-africa",
+        "https://www.linkedin.com/company/the-ai-collective-south-africa/home/",
         "https://www.aicollective.com/"
       ],
       "relatedCommunityIds": [
-        "claude-community",
         "ai-tinkerers-cape-town",
+        "sip-and-cloud-tech",
+        "claude-community",
         "cape-town-future-tech-collective",
-        "build-club"
+        "hugging-face-discord-community",
+        "gdg-cloud-durban",
+        "datatalks-club",
+        "openai-forum"
       ],
       "note": "The public LinkedIn profile describes activity in Cape Town and Johannesburg, with a Pretoria event also advertised. Check local announcements for formats and costs."
     },
@@ -2611,9 +2759,10 @@
       ],
       "relatedCommunityIds": [
         "full-circle-community",
+        "running-late-club",
         "parkrun",
-        "cape-town-silent-book-club",
-        "lekker-chats"
+        "womhub-cape-town",
+        "clean-c"
       ],
       "note": "The events page includes Cape Town, Johannesburg and London gatherings. Some walks are free and for women aged 18 or older; other events may be ticketed."
     },
@@ -2653,10 +2802,11 @@
         "https://thelekkernetwork.com/request-to-join/"
       ],
       "relatedCommunityIds": [
-        "founders-and-friends",
         "the-founder-collab",
         "startup-club-za",
-        "connective-community-events"
+        "connective-community-events",
+        "unicorn-embassy",
+        "lekker-tech"
       ],
       "note": "Paid membership with an application and vetting process. Check current fees and eligibility on the membership page."
     },
@@ -2698,9 +2848,10 @@
       ],
       "relatedCommunityIds": [
         "startup-club-za",
-        "the-founder-collab",
         "uvu-africa",
-        "22-on-sloane"
+        "the-founder-collab",
+        "dazzle-angels",
+        "womhub-cape-town"
       ],
       "note": "Membership is selective and intended for people of colour working in the South African tech startup ecosystem. Review application criteria and fees for specific programmes."
     },
@@ -2742,8 +2893,9 @@
       "relatedCommunityIds": [
         "uvu-africa",
         "22-on-sloane",
-        "startup-club-za",
-        "south-africa-digital-accessibility-meetup"
+        "sip-and-cloud-tech",
+        "south-africa-digital-accessibility-meetup",
+        "girlcode"
       ],
       "note": "Africa-wide focus, rather than worldwide operations; the global scope value accommodates cross-border discovery in the current schema. Check eligibility, pricing and dates for individual programmes."
     },
@@ -2769,8 +2921,8 @@
       "format": "hybrid",
       "platform": "Website",
       "link": {
-        "url": "https://theopenletter.io/",
-        "label": "Explore The Open Letter"
+        "url": "https://www.thefoundercollab.com/",
+        "label": "Explore membership"
       },
       "frequency": null,
       "cost": "varies",
@@ -2778,22 +2930,27 @@
       "status": "listed",
       "lastVerified": "2026-12-31",
       "sourceUrls": [
+        "https://www.thefoundercollab.com/",
         "https://theopenletter.io/",
         "https://stack.theopenletter.io/partners/the-founder-collab",
         "https://theopenletter.io/p/sa-startup-collab"
       ],
       "relatedCommunityIds": [
-        "startup-club-za",
         "founders-and-friends",
+        "startup-club-za",
         "founder-nation",
+        "unicorn-embassy",
+        "darkies-in-tech",
+        "lean-startup-coffee",
+        "candid-collab",
         "the-lekker-network"
       ],
-      "note": "Previously referred to as The Open Collab in The Open Letter. The current directory describes The Founder Collab as paid; consult membership information for access and fees."
+      "note": "Previously referred to as The Open Collab in The Open Letter. The dedicated community site offers membership information; the Founder Stack directory describes the community as paid."
     },
     {
       "id": "cape-town-product-meetup",
       "name": "Cape Town Product Meetup",
-      "category": "technology",
+      "category": "design",
       "type": "community",
       "description": "A gathering for product managers, product owners, strategists and other product-minded people to exchange lessons and discuss building useful products.",
       "tags": [
@@ -2810,10 +2967,10 @@
         "scope": "local"
       },
       "format": "in_person",
-      "platform": "LinkedIn",
+      "platform": "Meetup",
       "link": {
-        "url": "https://www.linkedin.com/company/cape-town-product-meetup/home/",
-        "label": "Explore meetup"
+        "url": "https://www.meetup.com/cape-town-product-managers-meetup/",
+        "label": "Visit Meetup group"
       },
       "frequency": null,
       "cost": "unknown",
@@ -2821,17 +2978,19 @@
       "status": "listed",
       "lastVerified": "2026-12-31",
       "sourceUrls": [
+        "https://www.meetup.com/cape-town-product-managers-meetup/",
         "https://www.linkedin.com/company/cape-town-product-meetup/home/",
-        "https://za.linkedin.com/company/cape-town-product-meetup",
-        "https://www.meetup.com/cape-town-product-managers-meetup/"
+        "https://za.linkedin.com/company/cape-town-product-meetup"
       ],
       "relatedCommunityIds": [
-        "scrum-user-group-south-africa",
+        "mind-the-product",
         "ux-south-africa",
+        "designers-unite-cape-town",
+        "scrum-user-group-south-africa",
         "tech-leadership-meetup",
-        "design-buddies"
+        "connective-community-events"
       ],
-      "note": "The public Meetup group lists events and registration details. Check the latest event for costs and venue."
+      "note": "The public Meetup group lists event history and registration details. Check the latest event for cost, date and venue."
     },
     {
       "id": "scrum-user-group-south-africa",
@@ -2870,8 +3029,9 @@
       "relatedCommunityIds": [
         "cape-town-product-meetup",
         "tech-leadership-meetup",
-        "cape-town-software-development-meetup",
-        "developer-user-group"
+        "developer-user-group",
+        "mind-the-product",
+        "uct-gsb-allan-gray-centre"
       ],
       "note": "Regular meetups are advertised as free; separate conferences or special events may have different fees."
     },
@@ -2895,10 +3055,10 @@
         "scope": "national"
       },
       "format": "in_person",
-      "platform": "LinkedIn",
+      "platform": "Website",
       "link": {
-        "url": "https://www.linkedin.com/company/connective-sa/home/",
-        "label": "Explore community"
+        "url": "https://connective.africa/",
+        "label": "Explore community events"
       },
       "frequency": null,
       "cost": "free",
@@ -2906,15 +3066,16 @@
       "status": "listed",
       "lastVerified": "2026-12-31",
       "sourceUrls": [
+        "https://connective.africa/",
         "https://www.linkedin.com/company/connective-sa/home/",
         "https://za.linkedin.com/company/connective-sa",
-        "https://connective.africa/",
         "https://connective.africa/privacy"
       ],
       "relatedCommunityIds": [
         "tech-leadership-meetup",
         "the-lekker-network",
-        "the-ai-collective-south-africa",
+        "uct-gsb-allan-gray-centre",
+        "code-and",
         "cape-town-product-meetup"
       ],
       "note": "Community participation is advertised as free; events are curated and invitation-only with specific seniority or role requirements."
@@ -2954,9 +3115,10 @@
       ],
       "relatedCommunityIds": [
         "founders-and-friends",
-        "makers-founders-ct",
         "startup-club-za",
-        "unicorn-embassy"
+        "innovation-city",
+        "unicorn-embassy",
+        "founder-nation"
       ],
       "note": "Check individual event listings for format, venues and ticket requirements."
     },
@@ -2996,8 +3158,10 @@
       "relatedCommunityIds": [
         "johannesburg-hiking-club",
         "wills-green-walk",
+        "parkrun",
         "clean-c",
-        "parkrun"
+        "running-late-club",
+        "founders-running-club"
       ],
       "note": "Hikes are advertised on Meetup; membership applications are available. Confirm guest access, fees, route difficulty and required equipment before attending."
     },
@@ -3038,8 +3202,8 @@
       "relatedCommunityIds": [
         "meridian-hiking-club",
         "parkrun",
-        "running-late-club",
-        "wills-green-walk"
+        "jozi-silent-book-club",
+        "founders-running-club"
       ],
       "note": "Membership and some camping activities have access requirements; check current guest policies, fees, hike difficulty and required equipment."
     },
@@ -3077,13 +3241,15 @@
       "sourceUrls": [
         "https://www.parkrun.com/",
         "https://magazine.parkrun.com/about/",
-        "https://www.parkrun.co.za/"
+        "https://www.parkrun.co.za/",
+        "https://support.parkrun.com/hc/en-us/articles/205595392-1-1-How-do-I-register-for-parkrun"
       ],
       "relatedCommunityIds": [
-        "founders-running-club",
         "running-late-club",
+        "founders-running-club",
         "meridian-hiking-club",
         "johannesburg-hiking-club",
+        "clean-c",
         "socially-gathering"
       ],
       "note": "Register once to get a barcode. Local events may be cancelled or rescheduled; check the event page before going."
@@ -3127,10 +3293,13 @@
       ],
       "relatedCommunityIds": [
         "aws-user-group-cape-town",
-        "gdg-cape-town",
         "the-ai-collective-south-africa",
         "girlcode",
-        "tech-leadership-meetup"
+        "uvu-africa",
+        "injini-edtech-ecosystem",
+        "cape-town-future-tech-collective",
+        "gdg-cape-town",
+        "gdg-cloud-durban"
       ],
       "note": "Cape Town gatherings have included activities at the AWS Skills Centre, with a wider South African digital inclusion focus. Check the organiser’s announcements for upcoming dates, formats, access and costs. Website details were corroborated by public event announcements and an Africa Tech Festival profile."
     },
@@ -3171,7 +3340,8 @@
       "relatedCommunityIds": [
         "claude-community",
         "codex-community-events",
-        "the-ai-collective-south-africa",
+        "openai-forum",
+        "build-club",
         "ai-tinkerers-cape-town"
       ],
       "note": "Event names include Grok Bot meetups and Grok Build sessions. Check each listing for local availability, registration and costs."
@@ -3214,7 +3384,8 @@
         "codex-community-events",
         "claude-community",
         "the-ai-collective-south-africa",
-        "datatalks-club"
+        "spacexsi-community",
+        "philosophy-cafe-online"
       ],
       "note": "Distinct from OpenAI’s developer forum. Public livestreams and content are available; create a profile for broader participation and check individual event requirements."
     },
@@ -3254,11 +3425,12 @@
         "https://luma.com/codex-community"
       ],
       "relatedCommunityIds": [
-        "openai-forum",
-        "cursor-community",
         "claude-community",
         "build-club",
-        "ai-tinkerers-cape-town"
+        "openai-forum",
+        "lovable-community",
+        "ai-tinkerers-cape-town",
+        "spacexsi-community"
       ],
       "note": "Events are hosted in different cities. Check each event for location, format, capacity, fees and registration."
     },
@@ -3298,11 +3470,11 @@
         "https://docs.lovable.dev/introduction/faq"
       ],
       "relatedCommunityIds": [
-        "cursor-community",
         "codex-community-events",
         "build-club",
+        "indie-hackers-cape-town",
         "the-creator-club-cape-town",
-        "founder-nation"
+        "design-buddies"
       ],
       "note": "Community activities are generally advertised as free; separate product usage and optional services may incur charges. Specific programmes require an application."
     },
@@ -3343,8 +3515,9 @@
       "relatedCommunityIds": [
         "datatalks-club",
         "the-ai-collective-south-africa",
+        "build-club",
         "claude-community",
-        "build-club"
+        "gdg-cloud-durban"
       ],
       "note": "Follow the public community page’s Discord joining and verification instructions."
     },
@@ -3384,16 +3557,17 @@
       ],
       "relatedCommunityIds": [
         "zatech",
-        "code-and",
+        "levelup-za",
         "developer-user-group",
-        "levelup-za"
+        "code-and",
+        "the-lekker-network"
       ],
       "note": "The community is aimed at South African technology workers, including those living abroad. Follow the public website’s joining process."
     },
     {
       "id": "mind-the-product",
       "name": "Mind the Product",
-      "category": "learning",
+      "category": "design",
       "type": "community",
       "description": "An international community for product professionals to exchange ideas, get peer feedback and develop their skills through Slack, meetups and learning events.",
       "tags": [
@@ -3427,9 +3601,10 @@
       ],
       "relatedCommunityIds": [
         "cape-town-product-meetup",
-        "scrum-user-group-south-africa",
+        "design-buddies",
         "ux-south-africa",
-        "design-buddies"
+        "scrum-user-group-south-africa",
+        "write-the-docs"
       ],
       "note": "Slack discussions and other community resources are available alongside events and professional development offerings; confirm pricing and access for specific activities."
     },
@@ -3470,16 +3645,16 @@
         "https://www.writethedocs.org/about/events-activities/"
       ],
       "relatedCommunityIds": [
-        "mind-the-product",
-        "freecodecamp-community",
         "south-africa-digital-accessibility-meetup",
-        "shut-up-and-write-online"
+        "wordpress-cape-town",
+        "freecodecamp-community",
+        "shut-up-and-write-online",
+        "mind-the-product",
+        "joburg-writers-collective"
       ],
       "note": "A short signup form is required for Slack. Check meetup and conference listings for registration and fees."
     }
   ],
-  "drafts": [
-  ],
-  "archive": [
-  ]
+  "drafts": [],
+  "archive": []
 }
