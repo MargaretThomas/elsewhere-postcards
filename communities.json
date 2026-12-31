@@ -987,7 +987,7 @@
       "name": "ZATech",
       "category": "technology",
       "type": "community",
-      "description": "A South African technology community for sharing knowledge, learning together and meeting fellow technologists. Its main gathering space is Slack, with occasional social and technical events in different cities.",
+      "description": "A South African technology community connecting developers, product managers, designers, entrepreneurs and tech enthusiasts through Slack and occasional events.",
       "tags": [
         "software development",
         "technology",
@@ -997,23 +997,24 @@
         "artificial intelligence"
       ],
       "location": {
-        "city": "Cape Town",
-        "region": "Western Cape",
+        "city": null,
+        "region": null,
         "country": "South Africa",
         "scope": "national"
       },
       "format": "hybrid",
-      "platform": "Meetup",
+      "platform": "Website",
       "link": {
-        "url": "https://www.meetup.com/zatech/",
-        "label": "Visit Meetup group"
+        "url": "https://zatech.co.za/",
+        "label": "Explore community and request an invite"
       },
       "frequency": null,
-      "cost": "unknown",
-      "access": "check_requirements",
+      "cost": "free",
+      "access": "application_or_contact",
       "status": "listed",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-31",
       "sourceUrls": [
+        "https://zatech.co.za/",
         "https://www.meetup.com/zatech/"
       ],
       "relatedCommunityIds": [
@@ -1022,9 +1023,11 @@
         "developer-user-group",
         "ladies-that-code",
         "lean-startup-coffee",
-        "south-africa-digital-accessibility-meetup"
+        "south-africa-digital-accessibility-meetup",
+        "lekker-tech",
+        "mind-the-product"
       ],
-      "note": "Most discussion takes place online in Slack; in-person events have taken place in Cape Town and Johannesburg. Consult the Meetup group for events."
+      "note": "Most discussion takes place on Slack. Membership is free and invite-only to reduce spam; follow the official website’s public email-based request process. The Meetup group is retained as an additional event source."
     },
     {
       "id": "cape-town-future-tech-collective",
