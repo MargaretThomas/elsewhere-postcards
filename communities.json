@@ -3084,6 +3084,395 @@
         "socially-gathering"
       ],
       "note": "Register once to get a barcode. Local events may be cancelled or rescheduled; check the event page before going."
+    },
+    {
+      "id": "sip-and-cloud-tech",
+      "name": "Sip & Cloud Tech",
+      "category": "technology",
+      "type": "community",
+      "description": "A South African technology community helping people develop cloud, AI, cybersecurity and digital skills through shared learning, networking and community initiatives.",
+      "tags": [
+        "cloud computing",
+        "artificial intelligence",
+        "cybersecurity",
+        "digital skills",
+        "digital inclusion",
+        "peer learning",
+        "entrepreneurship"
+      ],
+      "location": {
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "scope": "national"
+      },
+      "format": "in_person",
+      "platform": "Website",
+      "link": {
+        "url": "https://sipandcloud.co.za/",
+        "label": "Explore community and events"
+      },
+      "frequency": null,
+      "cost": "unknown",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://sipandcloud.co.za/",
+        "https://www.linkedin.com/posts/sipandcloudtechusergroupafricaandbeyoud_sipandcloudtech-mandeladay-digitalinclusion-activity-7481372000091865088-b8qC",
+        "https://welcome.informaengage.com/welcome2026/africa-tech-festival-2026/an-africa-tech-festival-story/"
+      ],
+      "relatedCommunityIds": [
+        "aws-user-group-cape-town",
+        "gdg-cape-town",
+        "the-ai-collective-south-africa",
+        "girlcode",
+        "tech-leadership-meetup"
+      ],
+      "note": "Cape Town gatherings have included activities at the AWS Skills Centre, with a wider South African digital inclusion focus. Check the organiser’s announcements for upcoming dates, formats, access and costs. Website details were corroborated by public event announcements and an Africa Tech Festival profile."
+    },
+    {
+      "id": "spacexsi-community",
+      "name": "SpaceXSI Community (Grok Bot & Grok Build)",
+      "category": "technology",
+      "type": "event_series",
+      "description": "A worldwide calendar of community-led gatherings for people exploring Grok, sharing AI projects and building together.",
+      "tags": [
+        "artificial intelligence",
+        "grok",
+        "builders",
+        "technology",
+        "meetups",
+        "workshops"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "scope": "global"
+      },
+      "format": "in_person",
+      "platform": "Luma",
+      "link": {
+        "url": "https://luma.com/spacexsi-community",
+        "label": "Explore community events"
+      },
+      "frequency": null,
+      "cost": "unknown",
+      "access": "registration",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://luma.com/spacexsi-community"
+      ],
+      "relatedCommunityIds": [
+        "claude-community",
+        "codex-community-events",
+        "the-ai-collective-south-africa",
+        "ai-tinkerers-cape-town"
+      ],
+      "note": "Event names include Grok Bot meetups and Grok Build sessions. Check each listing for local availability, registration and costs."
+    },
+    {
+      "id": "openai-forum",
+      "name": "OpenAI Forum",
+      "category": "technology",
+      "type": "community",
+      "description": "A global community for people from different fields to discuss how AI affects their work and lives through livestreams, meetups and shared learning.",
+      "tags": [
+        "artificial intelligence",
+        "openai",
+        "technology",
+        "discussion",
+        "peer learning",
+        "community events"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "scope": "global"
+      },
+      "format": "hybrid",
+      "platform": "Website",
+      "link": {
+        "url": "https://forum.openai.com/",
+        "label": "Explore forum and events"
+      },
+      "frequency": "Weekly livestreams advertised; local events vary",
+      "cost": "unknown",
+      "access": "registration",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://forum.openai.com/"
+      ],
+      "relatedCommunityIds": [
+        "codex-community-events",
+        "claude-community",
+        "the-ai-collective-south-africa",
+        "datatalks-club"
+      ],
+      "note": "Distinct from OpenAI’s developer forum. Public livestreams and content are available; create a profile for broader participation and check individual event requirements."
+    },
+    {
+      "id": "codex-community-events",
+      "name": "Codex Community Events",
+      "category": "technology",
+      "type": "event_series",
+      "description": "Meet developers and builders using Codex through community workshops, practical build nights, demonstrations and hackathons.",
+      "tags": [
+        "codex",
+        "openai",
+        "software development",
+        "artificial intelligence",
+        "agents",
+        "hackathons",
+        "workshops"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "scope": "global"
+      },
+      "format": "in_person",
+      "platform": "Luma",
+      "link": {
+        "url": "https://luma.com/codex-community",
+        "label": "Explore Codex events"
+      },
+      "frequency": null,
+      "cost": "unknown",
+      "access": "registration",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://luma.com/codex-community"
+      ],
+      "relatedCommunityIds": [
+        "openai-forum",
+        "cursor-community",
+        "claude-community",
+        "build-club",
+        "ai-tinkerers-cape-town"
+      ],
+      "note": "Events are hosted in different cities. Check each event for location, format, capacity, fees and registration."
+    },
+    {
+      "id": "lovable-community",
+      "name": "Lovable Community",
+      "category": "technology",
+      "type": "community",
+      "description": "A community for people of different technical skill levels to create software with AI, share experiences and build together online and at local events.",
+      "tags": [
+        "lovable",
+        "artificial intelligence",
+        "software development",
+        "no-code",
+        "discord",
+        "builders"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "scope": "global"
+      },
+      "format": "hybrid",
+      "platform": "Website",
+      "link": {
+        "url": "https://lovable.dev/community",
+        "label": "Explore community and Discord"
+      },
+      "frequency": null,
+      "cost": "free",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://lovable.dev/community",
+        "https://docs.lovable.dev/introduction/faq"
+      ],
+      "relatedCommunityIds": [
+        "cursor-community",
+        "codex-community-events",
+        "build-club",
+        "the-creator-club-cape-town",
+        "founder-nation"
+      ],
+      "note": "Community activities are generally advertised as free; separate product usage and optional services may incur charges. Specific programmes require an application."
+    },
+    {
+      "id": "hugging-face-discord-community",
+      "name": "Hugging Face Discord Community",
+      "category": "technology",
+      "type": "community",
+      "description": "An online community for exchanging machine learning knowledge, discussing models and collaborating on open-source AI projects.",
+      "tags": [
+        "hugging face",
+        "machine learning",
+        "artificial intelligence",
+        "open source",
+        "discord",
+        "peer learning"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "scope": "global"
+      },
+      "format": "online",
+      "platform": "Website",
+      "link": {
+        "url": "https://huggingface.co/discord-community",
+        "label": "Explore Discord community"
+      },
+      "frequency": null,
+      "cost": "unknown",
+      "access": "registration",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://huggingface.co/discord-community"
+      ],
+      "relatedCommunityIds": [
+        "datatalks-club",
+        "the-ai-collective-south-africa",
+        "claude-community",
+        "build-club"
+      ],
+      "note": "Follow the public community page’s Discord joining and verification instructions."
+    },
+    {
+      "id": "lekker-tech",
+      "name": "Lekker Tech",
+      "category": "technology",
+      "type": "community",
+      "description": "A relaxed Slack community for South African developers and technology workers to meet, socialise and support one another at home or abroad.",
+      "tags": [
+        "software development",
+        "technology",
+        "slack",
+        "south african diaspora",
+        "peer support",
+        "networking"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "scope": "global"
+      },
+      "format": "online",
+      "platform": "Website",
+      "link": {
+        "url": "https://lekkertech.org.za/",
+        "label": "Explore Slack community"
+      },
+      "frequency": null,
+      "cost": "free",
+      "access": "registration",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://lekkertech.org.za/"
+      ],
+      "relatedCommunityIds": [
+        "zatech",
+        "code-and",
+        "developer-user-group",
+        "levelup-za"
+      ],
+      "note": "The community is aimed at South African technology workers, including those living abroad. Follow the public website’s joining process."
+    },
+    {
+      "id": "mind-the-product",
+      "name": "Mind the Product",
+      "category": "learning",
+      "type": "community",
+      "description": "An international community for product professionals to exchange ideas, get peer feedback and develop their skills through Slack, meetups and learning events.",
+      "tags": [
+        "product management",
+        "product strategy",
+        "product design",
+        "slack",
+        "peer learning",
+        "career development"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "scope": "global"
+      },
+      "format": "hybrid",
+      "platform": "Website",
+      "link": {
+        "url": "https://www.mindtheproduct.com/",
+        "label": "Explore product community"
+      },
+      "frequency": null,
+      "cost": "varies",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://www.mindtheproduct.com/",
+        "https://www.mindtheproduct.com/product-management-slack-community/"
+      ],
+      "relatedCommunityIds": [
+        "cape-town-product-meetup",
+        "scrum-user-group-south-africa",
+        "ux-south-africa",
+        "design-buddies"
+      ],
+      "note": "Slack discussions and other community resources are available alongside events and professional development offerings; confirm pricing and access for specific activities."
+    },
+    {
+      "id": "write-the-docs",
+      "name": "Write the Docs",
+      "category": "learning",
+      "type": "community",
+      "description": "A global community of technical writers, developers and other documentation practitioners exchanging knowledge through Slack, meetups and conferences.",
+      "tags": [
+        "technical writing",
+        "documentation",
+        "software development",
+        "developer experience",
+        "slack",
+        "peer learning"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "scope": "global"
+      },
+      "format": "hybrid",
+      "platform": "Website",
+      "link": {
+        "url": "https://www.writethedocs.org/",
+        "label": "Explore documentation community"
+      },
+      "frequency": null,
+      "cost": "varies",
+      "access": "registration",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://www.writethedocs.org/",
+        "https://www.writethedocs.org/slack/",
+        "https://www.writethedocs.org/about/events-activities/"
+      ],
+      "relatedCommunityIds": [
+        "mind-the-product",
+        "freecodecamp-community",
+        "south-africa-digital-accessibility-meetup",
+        "shut-up-and-write-online"
+      ],
+      "note": "A short signup form is required for Slack. Check meetup and conference listings for registration and fees."
     }
   ],
   "drafts": [
