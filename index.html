@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#EDF1F2">
+  <meta name="description" content="Discover communities, gatherings and shared interests. One community leads to another.">
+  <title>Elsewhere — Discover communities</title>
+  <link rel="icon" type="image/png" href="./assets/butterfly.png">
+  <link rel="stylesheet" href="./styles.css?v=3">
+  <script defer src="./app.js?v=5"></script>
+</head>
+<body id="top" data-source="./communities.json">
+  <a class="skip-link" href="#directory">Skip to communities</a>
+  <header class="site-header">
+    <div class="page-width header-inner">
+      <a class="wordmark" href="#top" aria-label="Elsewhere home">elsewhere<span>.</span></a>
+      <img class="header-butterfly decorative-image" src="./assets/butterfly.png" alt="" width="46" height="46" decoding="async">
+    </div>
+  </header>
+
+  <main class="page-width">
+    <section class="intro" aria-labelledby="page-title">
+      <div class="intro-copy">
+        <h1 id="page-title">Find somewhere <em>else.</em></h1>
+        <p>Discover communities to learn, create and connect.</p>
+      </div>
+      <img class="intro-illustration decorative-image" src="./assets/signpost.png" alt="" width="120" height="120" decoding="async">
+    </section>
+
+    <section class="directory" id="directory" aria-label="Community directory">
+      <form class="filter-panel" id="filter-form" role="search" aria-label="Search and filter communities">
+        <div class="filter-search-row">
+          <label class="search-field" for="search-input">
+            <span class="visually-hidden">Search communities</span>
+            <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.6" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <input id="search-input" name="search" type="search" placeholder="Search communities, places or interests…" autocomplete="off" disabled>
+          </label>
+          <button class="shuffle-button" id="shuffle-button" type="button" disabled>
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 6h3c5 0 7 12 12 12h3m-4-4 4 4-4 4M3 18h3c2 0 3.5-2.3 5-5m2-3c1.5-2.7 3-4 5-4h3m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Shuffle
+          </button>
+        </div>
+        <div class="filter-options">
+          <div class="filter-field">
+            <label class="visually-hidden" for="category-filter">Interest</label>
+            <select id="category-filter" disabled><option value="">All interests</option></select>
+          </div>
+          <div class="filter-field">
+            <label class="visually-hidden" for="location-filter">Location</label>
+            <select id="location-filter" disabled><option value="">All locations</option></select>
+          </div>
+          <div class="filter-field">
+            <label class="visually-hidden" for="format-filter">Format</label>
+            <select id="format-filter" disabled><option value="">Any format</option></select>
+          </div>
+          <button type="button" class="reset-button" id="reset-button" disabled>Clear filters</button>
+        </div>
+      </form>
+
+      <div class="results-heading">
+        <h2>Communities</h2>
+        <p class="results-count" id="results-count" aria-live="polite" aria-atomic="true">Loading communities…</p>
+      </div>
+
+      <div id="loading-state" class="status-panel">
+        <span class="loading-dot" aria-hidden="true"></span>
+        <p>Finding communities…</p>
+      </div>
+      <div id="error-state" class="status-panel" role="alert" hidden>
+        <img class="status-illustration decorative-image" src="./assets/signpost.png" alt="" width="100" height="100" decoding="async">
+        <h3>Directory unavailable</h3>
+        <p id="error-message">Please try again.</p>
+        <button class="secondary-button" id="retry-button" type="button">Try again</button>
+      </div>
+      <div id="empty-state" class="status-panel" hidden>
+        <img class="status-illustration decorative-image" src="./assets/bench.png" alt="" width="128" height="128" decoding="async">
+        <h3 id="empty-title">Nothing quite like that yet.</h3>
+        <p id="empty-message">Try another search or clear your filters.</p>
+        <button class="secondary-button" id="empty-reset" type="button">Clear filters</button>
+      </div>
+
+      <ul id="community-grid" class="community-grid" aria-label="Communities" aria-busy="true"></ul>
+      <div class="load-more-row" id="load-more-row" hidden>
+        <button class="secondary-button" id="load-more-button" type="button">Show more communities</button>
+        <span id="remaining-count" class="remaining-count"></span>
+      </div>
+    </section>
+    <noscript><p class="status-panel">Elsewhere needs JavaScript to load the community directory.</p></noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-width footer-inner">
+      <img class="footer-sprig decorative-image" src="./assets/sprig.png" alt="" width="72" height="72" loading="lazy" decoding="async">
+      <div class="footer-copy">
+        <p class="footer-brand">elsewhere<span>.</span></p>
+      </div>
+      <a class="back-to-top" href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>

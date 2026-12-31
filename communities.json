@@ -1,0 +1,1284 @@
+{
+  "schemaVersion": "1.0.0",
+  "directory": {
+    "name": "Elsewhere",
+    "description": "A serendipitous directory of communities, gatherings and useful ecosystems. Discover somewhere new.",
+    "updatedAt": "2026-12-26",
+    "defaultOrder": "shuffle",
+    "relationshipMeaning": "Suggested related interests and discovery paths; no partnership, endorsement or overlapping membership is implied.",
+    "verificationMeaning": "A publicly accessible source was found or checked on lastVerified. It does not guarantee current activity, upcoming events, eligibility or availability. Confirm details with the organiser.",
+    "displayPolicy": "Render only communities. Drafts and archives are retained for curation and must not appear in the default public directory. Do not store private notes, contacts, or restricted invitation links in a hosted JSON file."
+  },
+  "categories": [
+    {
+      "id": "technology",
+      "label": "Technology",
+      "color": "#7795A6"
+    },
+    {
+      "id": "entrepreneurship",
+      "label": "Founders & entrepreneurship",
+      "color": "#C49A40"
+    },
+    {
+      "id": "coworking",
+      "label": "Coworking",
+      "color": "#78805A"
+    },
+    {
+      "id": "creative",
+      "label": "Arts & creativity",
+      "color": "#BA7056"
+    },
+    {
+      "id": "social",
+      "label": "Social & conversation",
+      "color": "#C99589"
+    },
+    {
+      "id": "learning",
+      "label": "Learning & development",
+      "color": "#577773"
+    },
+    {
+      "id": "hackathons",
+      "label": "Hackathons & challenges",
+      "color": "#B78749"
+    }
+  ],
+  "communities": [
+    {
+      "id": "cptmsdug",
+      "name": "Cape Town Microsoft Developer User Group",
+      "category": "technology",
+      "type": "community",
+      "description": "Meet other developers and explore .NET, Microsoft technologies and practical software engineering through technical talks and community events.",
+      "tags": [
+        "software development",
+        "dotnet",
+        "csharp",
+        "azure",
+        "technical talks"
+      ],
+      "location": {
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "in_person",
+      "platform": "Meetup",
+      "link": {
+        "url": "https://www.meetup.com/cape-town-ms-dev-user-group/",
+        "label": "Visit Meetup group"
+      },
+      "frequency": null,
+      "cost": "unknown",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-26",
+      "sourceUrls": [
+        "https://www.meetup.com/cape-town-ms-dev-user-group/",
+        "https://cptmsdug.dev/contact.html"
+      ],
+      "relatedCommunityIds": [
+        "cape-town-software-development-meetup",
+        "levelup-za",
+        "tech-leadership-meetup"
+      ],
+      "note": null
+    },
+    {
+      "id": "cape-town-software-development-meetup",
+      "name": "Cape Town Software Development Meetup",
+      "category": "technology",
+      "type": "community",
+      "description": "A community for developers, students and curious technologists. Gatherings include technical talks, lean coffees, hackathons and informal conversations.",
+      "tags": [
+        "software development",
+        "hackathons",
+        "technical talks",
+        "peer learning"
+      ],
+      "location": {
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "in_person",
+      "platform": "Meetup",
+      "link": {
+        "url": "https://www.meetup.com/cape-town-software-development-meetup/",
+        "label": "Visit Meetup group"
+      },
+      "frequency": null,
+      "cost": "unknown",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-26",
+      "sourceUrls": [
+        "https://www.meetup.com/cape-town-software-development-meetup/"
+      ],
+      "relatedCommunityIds": [
+        "ai-tinkerers-cape-town",
+        "cptmsdug",
+        "interledger-open-payment-hackathons",
+        "offerzen-community"
+      ],
+      "note": null
+    },
+    {
+      "id": "tech-leadership-meetup",
+      "name": "Tech Leadership Meetup",
+      "category": "technology",
+      "type": "community",
+      "description": "A space for experienced and aspiring technology leaders to learn from each other through conversations about engineering, leadership and teams.",
+      "tags": [
+        "engineering leadership",
+        "management",
+        "career development",
+        "peer learning"
+      ],
+      "location": {
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "in_person",
+      "platform": "Meetup",
+      "link": {
+        "url": "https://www.meetup.com/tech-leadership-meetup/",
+        "label": "Visit Meetup group"
+      },
+      "frequency": null,
+      "cost": "unknown",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-26",
+      "sourceUrls": [
+        "https://www.meetup.com/tech-leadership-meetup/"
+      ],
+      "relatedCommunityIds": [
+        "code-and",
+        "cptmsdug",
+        "uct-gsb-allan-gray-centre"
+      ],
+      "note": null
+    },
+    {
+      "id": "ai-tinkerers-cape-town",
+      "name": "AI Tinkerers Cape Town",
+      "category": "technology",
+      "type": "community",
+      "description": "A local chapter for people building AI systems, with practical demonstrations, prototypes and conversations about the challenges of making AI work.",
+      "tags": [
+        "artificial intelligence",
+        "agents",
+        "prototyping",
+        "founders",
+        "technical talks"
+      ],
+      "location": {
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "in_person",
+      "platform": "Website",
+      "link": {
+        "url": "https://cape-town.aitinkerers.org/",
+        "label": "Explore community"
+      },
+      "frequency": null,
+      "cost": "unknown",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-26",
+      "sourceUrls": [
+        "https://cape-town.aitinkerers.org/",
+        "https://cape-town.aitinkerers.org/?tab=community"
+      ],
+      "relatedCommunityIds": [
+        "cape-town-software-development-meetup",
+        "indie-hackers-cape-town",
+        "levelup-za",
+        "makers-founders-ct"
+      ],
+      "note": "Check the event page for registration and any selection criteria."
+    },
+    {
+      "id": "levelup-za",
+      "name": "LevelUp ZA Software Developers",
+      "category": "technology",
+      "type": "community",
+      "description": "A developer community that connects people interested in software. Its online AI Show & Tell sessions invite participants to demonstrate what they are building or listen and learn.",
+      "tags": [
+        "software development",
+        "artificial intelligence",
+        "show and tell",
+        "peer learning"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "South Africa",
+        "scope": "national"
+      },
+      "format": "hybrid",
+      "platform": "Meetup",
+      "link": {
+        "url": "https://www.meetup.com/levelup-za-software-developers/",
+        "label": "Visit Meetup group"
+      },
+      "frequency": "Weekly AI Show & Tell; other events vary",
+      "cost": "unknown",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-26",
+      "sourceUrls": [
+        "https://www.meetup.com/levelup-za-software-developers/",
+        "https://www.meetup.com/levelup-za-software-developers/events/317550506/"
+      ],
+      "relatedCommunityIds": [
+        "ai-tinkerers-cape-town",
+        "cptmsdug",
+        "offerzen-community"
+      ],
+      "note": "Confirm the current Show & Tell schedule on Meetup."
+    },
+    {
+      "id": "girlcode",
+      "name": "GirlCode",
+      "category": "learning",
+      "type": "organisation",
+      "description": "A South African nonprofit helping girls and women gain technology skills, develop confidence and access learning and career opportunities.",
+      "tags": [
+        "women in tech",
+        "coding",
+        "mentorship",
+        "education"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "South Africa",
+        "scope": "national"
+      },
+      "format": "hybrid",
+      "platform": "Website",
+      "link": {
+        "url": "https://www.girlcode.co.za/",
+        "label": "Explore programmes"
+      },
+      "frequency": null,
+      "cost": "unknown",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-26",
+      "sourceUrls": [
+        "https://www.girlcode.co.za/",
+        "https://www.girlcode.co.za/about-us"
+      ],
+      "relatedCommunityIds": [
+        "code-and",
+        "offerzen-community",
+        "uvu-africa",
+        "womhub-cape-town"
+      ],
+      "note": "Eligibility, fees and formats depend on the programme."
+    },
+    {
+      "id": "code-and",
+      "name": "Code&",
+      "category": "technology",
+      "type": "community",
+      "description": "An inclusive Cape Town community for femme technologists, including femme-aligned non-binary people, centred on professional growth and a more inclusive technology industry.",
+      "tags": [
+        "women in tech",
+        "inclusion",
+        "professional development",
+        "community"
+      ],
+      "location": {
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "in_person",
+      "platform": "Website",
+      "link": {
+        "url": "https://www.code-and.co.za/",
+        "label": "Explore community"
+      },
+      "frequency": null,
+      "cost": "unknown",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-26",
+      "sourceUrls": [
+        "https://www.code-and.co.za/"
+      ],
+      "relatedCommunityIds": [
+        "girlcode",
+        "offerzen-community",
+        "tech-leadership-meetup",
+        "womhub-cape-town"
+      ],
+      "note": null
+    },
+    {
+      "id": "offerzen-community",
+      "name": "OfferZen Community",
+      "category": "technology",
+      "type": "community",
+      "description": "Developer resources, technical content, curated events and opportunities to connect with the broader software development ecosystem.",
+      "tags": [
+        "software development",
+        "developer events",
+        "career development",
+        "mentorship"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "South Africa",
+        "scope": "national"
+      },
+      "format": "online",
+      "platform": "Website",
+      "link": {
+        "url": "https://webflow-community.offerzen.com/",
+        "label": "Explore resources"
+      },
+      "frequency": null,
+      "cost": "unknown",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-26",
+      "sourceUrls": [
+        "https://webflow-community.offerzen.com/",
+        "https://docs.offerzen.com/en/articles/5744627-how-does-offerzen-source-developers"
+      ],
+      "relatedCommunityIds": [
+        "cape-town-software-development-meetup",
+        "code-and",
+        "girlcode",
+        "levelup-za"
+      ],
+      "note": "OfferZen also runs a job marketplace; this listing links to its community resources."
+    },
+    {
+      "id": "lean-startup-coffee",
+      "name": "Lean (Startup) Coffee",
+      "category": "entrepreneurship",
+      "type": "community",
+      "description": "An informal weekly conversation for people working on startups, where attendees propose topics, vote on them and discuss the ideas that most interest the group.",
+      "tags": [
+        "startups",
+        "lean coffee",
+        "founders",
+        "conversation",
+        "peer learning"
+      ],
+      "location": {
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "online",
+      "platform": "Meetup",
+      "link": {
+        "url": "https://www.meetup.com/lean-startup-coffee/",
+        "label": "Visit Meetup group"
+      },
+      "frequency": "Wednesdays at 07:30 SAST; one hour",
+      "cost": "unknown",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-26",
+      "sourceUrls": [
+        "https://www.meetup.com/lean-startup-coffee/"
+      ],
+      "relatedCommunityIds": [
+        "makers-founders-ct",
+        "wills-green-walk",
+        "zatech"
+      ],
+      "note": "The Meetup group lists upcoming online sessions. RSVP through Meetup and use the current event's meeting instructions."
+    },
+    {
+      "id": "indie-hackers-cape-town",
+      "name": "Indie Hackers Cape Town",
+      "category": "entrepreneurship",
+      "type": "community",
+      "description": "A welcoming community for independent makers, developers, designers and founders building products, side projects and businesses.",
+      "tags": [
+        "indie hacking",
+        "startups",
+        "side projects",
+        "founders",
+        "product development"
+      ],
+      "location": {
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "in_person",
+      "platform": "Website",
+      "link": {
+        "url": "https://ihct.co.za/",
+        "label": "Explore community"
+      },
+      "frequency": null,
+      "cost": "varies",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-26",
+      "sourceUrls": [
+        "https://ihct.co.za/",
+        "https://www.meetup.com/indie-hackers-cape-town/",
+        "https://www.linkedin.com/company/indie-hackers-cape-town/"
+      ],
+      "relatedCommunityIds": [
+        "ai-tinkerers-cape-town",
+        "innovation-city",
+        "lean-startup-coffee",
+        "makers-founders-ct",
+        "startup-club-za"
+      ],
+      "note": null
+    },
+    {
+      "id": "makers-founders-ct",
+      "name": "Makers & Founders CT",
+      "category": "coworking",
+      "type": "community",
+      "description": "Bring a project, early-stage idea or business and build alongside fellow makers and founders in a shared work session, usually at Workshop17 Watershed at the V&A Waterfront.",
+      "tags": [
+        "coworking",
+        "founders",
+        "side projects",
+        "accountability",
+        "indie hacking"
+      ],
+      "location": {
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "in_person",
+      "platform": "Meetup",
+      "link": {
+        "url": "https://www.meetup.com/makers-founders-ct/",
+        "label": "Visit Meetup group"
+      },
+      "frequency": "Approximately every two weeks; usually Saturdays",
+      "cost": "unknown",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-26",
+      "sourceUrls": [
+        "https://www.meetup.com/makers-founders-ct/",
+        "https://www.meetup.com/makers-founders-ct/events/317130453/"
+      ],
+      "relatedCommunityIds": [
+        "designers-unite-cape-town",
+        "joburg-writers-collective",
+        "lean-startup-coffee",
+        "wills-green-walk"
+      ],
+      "note": "Usual venue: Workshop17 Watershed, V&A Waterfront, Cape Town. Check the next event for dates, venue and any costs."
+    },
+    {
+      "id": "startup-club-za",
+      "name": "Startup Club ZA",
+      "category": "entrepreneurship",
+      "type": "community",
+      "description": "A South African startup ecosystem platform for connecting founders, operators, talent and investors, discovering roles and sharing news.",
+      "tags": [
+        "startups",
+        "founders",
+        "investors",
+        "jobs",
+        "networking"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "South Africa",
+        "scope": "national"
+      },
+      "format": "hybrid",
+      "platform": "Website",
+      "link": {
+        "url": "https://startupclubza.com/",
+        "label": "Explore platform"
+      },
+      "frequency": null,
+      "cost": "unknown",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-26",
+      "sourceUrls": [
+        "https://startupclubza.com/"
+      ],
+      "relatedCommunityIds": [
+        "22-on-sloane",
+        "dazzle-angels",
+        "indie-hackers-cape-town",
+        "innovation-city",
+        "lean-startup-coffee"
+      ],
+      "note": null
+    },
+    {
+      "id": "dazzle-angels",
+      "name": "Dazzle Angels",
+      "category": "entrepreneurship",
+      "type": "ecosystem_resource",
+      "description": "A female-focused South African angel fund with businesswomen who contribute expertise, networks and investment to early-stage businesses.",
+      "tags": [
+        "women founders",
+        "startup funding",
+        "angel investors",
+        "entrepreneurship"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "South Africa",
+        "scope": "national"
+      },
+      "format": "not_applicable",
+      "platform": "Website",
+      "link": {
+        "url": "https://www.dazzleangels.com/",
+        "label": "Explore resources"
+      },
+      "frequency": null,
+      "cost": "unknown",
+      "access": "application_or_contact",
+      "status": "listed",
+      "lastVerified": "2026-12-26",
+      "sourceUrls": [
+        "https://www.dazzleangels.com/"
+      ],
+      "relatedCommunityIds": [
+        "22-on-sloane",
+        "startup-club-za",
+        "womhub-cape-town"
+      ],
+      "note": "An investment organisation and founder resource, not a drop-in meetup or open-membership community. Funding is subject to its criteria."
+    },
+    {
+      "id": "innovation-city",
+      "name": "Innovation City",
+      "category": "entrepreneurship",
+      "type": "hub",
+      "description": "A Cape Town innovation and workspace hub where startups, entrepreneurs and other organisations can connect through events and memberships.",
+      "tags": [
+        "startups",
+        "founders",
+        "networking",
+        "coworking",
+        "innovation"
+      ],
+      "location": {
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "in_person",
+      "platform": "Website",
+      "link": {
+        "url": "https://www.innovationcity.co.za/",
+        "label": "Explore hub and events"
+      },
+      "frequency": null,
+      "cost": "varies",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-26",
+      "sourceUrls": [
+        "https://www.innovationcity.co.za/",
+        "https://www.innovationcity.co.za/memberships"
+      ],
+      "relatedCommunityIds": [
+        "indie-hackers-cape-town",
+        "sloane-connect-cape-town",
+        "startup-club-za",
+        "uvu-africa"
+      ],
+      "note": "Some services and events may require payment or membership."
+    },
+    {
+      "id": "uvu-africa",
+      "name": "UVU Africa",
+      "category": "entrepreneurship",
+      "type": "organisation",
+      "description": "A nonprofit technology and innovation ecosystem supporting digital skills, entrepreneurship and inclusive economic participation through programmes and hubs.",
+      "tags": [
+        "innovation",
+        "digital skills",
+        "entrepreneurship",
+        "technology",
+        "incubation"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "South Africa",
+        "scope": "national"
+      },
+      "format": "hybrid",
+      "platform": "Website",
+      "link": {
+        "url": "https://uvuafrica.com/",
+        "label": "Explore ecosystem"
+      },
+      "frequency": null,
+      "cost": "unknown",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-26",
+      "sourceUrls": [
+        "https://uvuafrica.com/"
+      ],
+      "relatedCommunityIds": [
+        "22-on-sloane",
+        "girlcode",
+        "innovation-city",
+        "interledger-open-payment-hackathons"
+      ],
+      "note": "Programme eligibility and access vary."
+    },
+    {
+      "id": "22-on-sloane",
+      "name": "22 On Sloane",
+      "category": "entrepreneurship",
+      "type": "hub",
+      "description": "A startup support organisation with programmes, events and a Cape Town hub for entrepreneurial learning and collaboration.",
+      "tags": [
+        "startups",
+        "entrepreneurship",
+        "incubation",
+        "coworking",
+        "events"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "South Africa",
+        "scope": "national"
+      },
+      "format": "hybrid",
+      "platform": "Website",
+      "link": {
+        "url": "https://www.22onsloane.co/events/",
+        "label": "Explore events"
+      },
+      "frequency": null,
+      "cost": "unknown",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-26",
+      "sourceUrls": [
+        "https://www.22onsloane.co/events/",
+        "https://www.22onsloane.co/sloane-connect-22-on-sloane-cape-town-hub/"
+      ],
+      "relatedCommunityIds": [
+        "dazzle-angels",
+        "sloane-connect-cape-town",
+        "startup-club-za",
+        "uvu-africa",
+        "womhub-cape-town"
+      ],
+      "note": "Check individual programme and event requirements."
+    },
+    {
+      "id": "sloane-connect-cape-town",
+      "name": "Sloane Connect Cape Town",
+      "category": "coworking",
+      "type": "event_series",
+      "description": "A recurring coworking gathering for founders, creatives, freelancers and entrepreneurs at the 22 On Sloane Cape Town hub.",
+      "tags": [
+        "coworking",
+        "founders",
+        "freelancers",
+        "creatives"
+      ],
+      "location": {
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "in_person",
+      "platform": "Website",
+      "link": {
+        "url": "https://www.22onsloane.co/sloane-connect-22-on-sloane-cape-town-hub/",
+        "label": "Explore session details"
+      },
+      "frequency": "Fridays advertised; confirm booking and holiday dates",
+      "cost": "unknown",
+      "access": "registration",
+      "status": "listed",
+      "lastVerified": "2026-12-26",
+      "sourceUrls": [
+        "https://www.22onsloane.co/sloane-connect-22-on-sloane-cape-town-hub/"
+      ],
+      "relatedCommunityIds": [
+        "22-on-sloane",
+        "innovation-city",
+        "makers-founders-ct",
+        "shut-up-and-write-cape-town"
+      ],
+      "note": "Check the linked organiser page for the current sign-up form, availability and any costs."
+    },
+    {
+      "id": "womhub-cape-town",
+      "name": "WomHub Cape Town",
+      "category": "entrepreneurship",
+      "type": "hub",
+      "description": "A collaborative workspace and entrepreneurial support hub for women, with events, workshops and opportunities to connect with other business builders.",
+      "tags": [
+        "women founders",
+        "coworking",
+        "entrepreneurship",
+        "professional development"
+      ],
+      "location": {
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "in_person",
+      "platform": "Website",
+      "link": {
+        "url": "https://www.womhub.com/cape-town-hub.html",
+        "label": "Explore hub"
+      },
+      "frequency": null,
+      "cost": "varies",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-26",
+      "sourceUrls": [
+        "https://www.womhub.com/cape-town-hub.html",
+        "https://www.womhub.com/womhub-spaces.html"
+      ],
+      "relatedCommunityIds": [
+        "22-on-sloane",
+        "code-and",
+        "dazzle-angels",
+        "girlcode",
+        "uct-gsb-allan-gray-centre"
+      ],
+      "note": "Workspace access, programme eligibility and event costs vary."
+    },
+    {
+      "id": "uct-gsb-allan-gray-centre",
+      "name": "UCT GSB Allan Gray Centre for Values-Based Leadership",
+      "category": "learning",
+      "type": "ecosystem_resource",
+      "description": "A university-based centre exploring values-driven leadership, sustainable business practices and the role of purpose and dignity in organisations.",
+      "tags": [
+        "leadership",
+        "ethics",
+        "sustainability",
+        "research",
+        "learning"
+      ],
+      "location": {
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "not_applicable",
+      "platform": "Website",
+      "link": {
+        "url": "https://www.gsb.uct.ac.za/allan-gray-centre/",
+        "label": "Explore centre and programmes"
+      },
+      "frequency": null,
+      "cost": "unknown",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-26",
+      "sourceUrls": [
+        "https://www.gsb.uct.ac.za/allan-gray-centre/"
+      ],
+      "relatedCommunityIds": [
+        "tech-leadership-meetup",
+        "womhub-cape-town"
+      ],
+      "note": "An academic centre rather than an open social group. Check the centre for public events or programmes."
+    },
+    {
+      "id": "lekker-chats",
+      "name": "Lekker Chats",
+      "category": "social",
+      "type": "community",
+      "description": "Thoughtful, guided conversations that make it easier to meet new people and explore interesting topics together in small groups.",
+      "tags": [
+        "conversation",
+        "friendship",
+        "social gatherings",
+        "curiosity"
+      ],
+      "location": {
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "in_person",
+      "platform": "Website",
+      "link": {
+        "url": "https://www.lekkerchats.com/",
+        "label": "Explore community"
+      },
+      "frequency": "Regular sessions; check calendar",
+      "cost": "varies",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-26",
+      "sourceUrls": [
+        "https://www.lekkerchats.com/",
+        "https://www.meetup.com/lekkerchats/"
+      ],
+      "relatedCommunityIds": [
+        "shut-up-and-write-cape-town"
+      ],
+      "note": null
+    },
+    {
+      "id": "shut-up-and-write-cape-town",
+      "name": "Shut Up & Write! Cape Town",
+      "category": "creative",
+      "type": "community",
+      "description": "A low-pressure writing community where people bring their own writing projects, work quietly together and can chat afterwards.",
+      "tags": [
+        "writing",
+        "coworking",
+        "creative projects",
+        "focus"
+      ],
+      "location": {
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "in_person",
+      "platform": "Website",
+      "link": {
+        "url": "https://www.shutupwrite.com/groups",
+        "label": "Find Cape Town writing groups"
+      },
+      "frequency": "Regular Gardens writing sessions listed",
+      "cost": "free",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-26",
+      "sourceUrls": [
+        "https://www.shutupwrite.com/groups",
+        "https://www.shutupwrite.com/series/id2xc52imXnJ/id2xc52kotRJ"
+      ],
+      "relatedCommunityIds": [
+        "lekker-chats",
+        "makers-founders-ct",
+        "sloane-connect-cape-town"
+      ],
+      "note": "The session is free; venue purchases or travel may cost extra."
+    },
+    {
+      "id": "ladies-that-code",
+      "name": "Entelect Ladies That Code",
+      "category": "learning",
+      "type": "community",
+      "description": "An approachable technology learning community for people of all experience levels, including complete beginners. Sessions cover both software-related subjects and professional skills.",
+      "tags": [
+        "coding",
+        "women in tech",
+        "beginner friendly",
+        "soft skills",
+        "professional development"
+      ],
+      "location": {
+        "city": "Johannesburg",
+        "region": "Gauteng",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "online",
+      "platform": "Meetup",
+      "link": {
+        "url": "https://www.meetup.com/ladies-that-code/",
+        "label": "Visit Meetup group"
+      },
+      "frequency": null,
+      "cost": "unknown",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-26",
+      "sourceUrls": [
+        "https://www.meetup.com/ladies-that-code/"
+      ],
+      "relatedCommunityIds": [
+        "developer-user-group",
+        "south-africa-digital-accessibility-meetup",
+        "zatech"
+      ],
+      "note": "Recent listed sessions were online. The group welcomes learners of any age or skill level; check its event calendar for the next session."
+    },
+    {
+      "id": "joburg-writers-collective",
+      "name": "Joburg Writers Collective",
+      "category": "creative",
+      "type": "community",
+      "description": "A supportive community for writers of any genre or experience level to make progress on their projects together, exchange ideas and optionally share work for feedback.",
+      "tags": [
+        "writing",
+        "creative writing",
+        "coworking",
+        "body doubling",
+        "feedback",
+        "accountability"
+      ],
+      "location": {
+        "city": "Johannesburg",
+        "region": "Gauteng",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "online",
+      "platform": "Meetup",
+      "link": {
+        "url": "https://www.meetup.com/joburg-writers-collective/",
+        "label": "Visit Meetup group"
+      },
+      "frequency": "Regular online writing sprints; check calendar",
+      "cost": "unknown",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-26",
+      "sourceUrls": [
+        "https://www.meetup.com/joburg-writers-collective/"
+      ],
+      "relatedCommunityIds": [
+        "makers-founders-ct"
+      ],
+      "note": "The group is based in Johannesburg and currently advertises online writing sprints. Join through Meetup for the relevant session details."
+    },
+    {
+      "id": "zatech",
+      "name": "ZATech",
+      "category": "technology",
+      "type": "community",
+      "description": "A South African technology community for sharing knowledge, learning together and meeting fellow technologists. Its main gathering space is Slack, with occasional social and technical events in different cities.",
+      "tags": [
+        "software development",
+        "technology",
+        "slack",
+        "networking",
+        "peer learning",
+        "artificial intelligence"
+      ],
+      "location": {
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "scope": "national"
+      },
+      "format": "hybrid",
+      "platform": "Meetup",
+      "link": {
+        "url": "https://www.meetup.com/zatech/",
+        "label": "Visit Meetup group"
+      },
+      "frequency": null,
+      "cost": "unknown",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-26",
+      "sourceUrls": [
+        "https://www.meetup.com/zatech/"
+      ],
+      "relatedCommunityIds": [
+        "aws-user-group-cape-town",
+        "cape-town-future-tech-collective",
+        "developer-user-group",
+        "ladies-that-code",
+        "lean-startup-coffee",
+        "south-africa-digital-accessibility-meetup"
+      ],
+      "note": "Most discussion takes place online in Slack; in-person events have taken place in Cape Town and Johannesburg. Consult the Meetup group for events."
+    },
+    {
+      "id": "cape-town-future-tech-collective",
+      "name": "Cape Town Future Tech Collective",
+      "category": "technology",
+      "type": "community",
+      "description": "A cross-industry community for exploring emerging technology, how businesses use it and the ways it changes the work we do. Previously the Cape Town JavaScript group, it now spans multiple technology stacks.",
+      "tags": [
+        "emerging technology",
+        "innovation",
+        "software development",
+        "business technology",
+        "technical talks"
+      ],
+      "location": {
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "in_person",
+      "platform": "Meetup",
+      "link": {
+        "url": "https://www.meetup.com/cape-town-ftc/",
+        "label": "Visit Meetup group"
+      },
+      "frequency": null,
+      "cost": "unknown",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-26",
+      "sourceUrls": [
+        "https://www.meetup.com/cape-town-ftc/"
+      ],
+      "relatedCommunityIds": [
+        "aws-user-group-cape-town",
+        "designers-unite-cape-town",
+        "developer-user-group",
+        "zatech"
+      ],
+      "note": "Hosted by Kurtosys; recent gatherings were held at its Claremont office. Confirm the venue and date on the event listing."
+    },
+    {
+      "id": "designers-unite-cape-town",
+      "name": "Designers Unite Cape Town Community",
+      "category": "creative",
+      "type": "community",
+      "description": "A relaxed gathering for Cape Town's creative and technology ecosystem, bringing together designers, product professionals, illustrators and animators to discuss their work and discover opportunities to collaborate.",
+      "tags": [
+        "design",
+        "ux",
+        "ui",
+        "product design",
+        "illustration",
+        "animation",
+        "creative community"
+      ],
+      "location": {
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "in_person",
+      "platform": "Meetup",
+      "link": {
+        "url": "https://www.meetup.com/designers-unite-cape-town/",
+        "label": "Visit Meetup group"
+      },
+      "frequency": null,
+      "cost": "unknown",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-26",
+      "sourceUrls": [
+        "https://www.meetup.com/designers-unite-cape-town/"
+      ],
+      "relatedCommunityIds": [
+        "cape-town-future-tech-collective",
+        "makers-founders-ct",
+        "south-africa-digital-accessibility-meetup"
+      ],
+      "note": "Formerly the Cape Town Dribbble Community. Run by Isoflow, with Workshop17 Watershed at the V&A Waterfront as its longstanding venue partner."
+    },
+    {
+      "id": "developer-user-group",
+      "name": "Developer User Group",
+      "category": "technology",
+      "type": "community",
+      "description": "A technology- and vendor-neutral software development community for beginners and experienced developers. Its talks explore engineering practices, patterns, languages, tools and practical lessons from the industry.",
+      "tags": [
+        "software development",
+        "engineering practices",
+        "software architecture",
+        "technical talks",
+        "peer learning"
+      ],
+      "location": {
+        "city": "Johannesburg",
+        "region": "Gauteng",
+        "country": "South Africa",
+        "scope": "national"
+      },
+      "format": "hybrid",
+      "platform": "Meetup",
+      "link": {
+        "url": "https://www.meetup.com/developerug/",
+        "label": "Visit Meetup group"
+      },
+      "frequency": "Monthly meetings; additional occasional events",
+      "cost": "unknown",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-26",
+      "sourceUrls": [
+        "https://www.meetup.com/developerug/"
+      ],
+      "relatedCommunityIds": [
+        "aws-user-group-cape-town",
+        "cape-town-future-tech-collective",
+        "ladies-that-code",
+        "zatech"
+      ],
+      "note": "Meetings are predominantly online, with occasional hybrid gatherings. People outside Johannesburg can participate remotely."
+    },
+    {
+      "id": "south-africa-digital-accessibility-meetup",
+      "name": "South Africa Digital Accessibility Meetup",
+      "category": "technology",
+      "type": "community",
+      "description": "A community for people interested in making digital experiences more accessible, including developers, designers, UX specialists and anyone curious about digital inclusion. Activities include talks, workshops and discussions about accessibility practices.",
+      "tags": [
+        "accessibility",
+        "digital inclusion",
+        "ux",
+        "web development",
+        "inclusive design",
+        "learning"
+      ],
+      "location": {
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "scope": "national"
+      },
+      "format": "online",
+      "platform": "Meetup",
+      "link": {
+        "url": "https://www.meetup.com/south-africa-digital-accessibility-meetup/",
+        "label": "Visit Meetup group"
+      },
+      "frequency": null,
+      "cost": "unknown",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-26",
+      "sourceUrls": [
+        "https://www.meetup.com/south-africa-digital-accessibility-meetup/"
+      ],
+      "relatedCommunityIds": [
+        "designers-unite-cape-town",
+        "ladies-that-code",
+        "zatech"
+      ],
+      "note": "Recent listed events were online; check the calendar for future sessions."
+    },
+    {
+      "id": "aws-user-group-cape-town",
+      "name": "AWS User Group Cape Town",
+      "category": "technology",
+      "type": "community",
+      "description": "An independent, community-led meetup for people learning, building and working with Amazon Web Services. Technical talks, live demonstrations and hands-on sessions cover cloud computing and real-world engineering.",
+      "tags": [
+        "aws",
+        "cloud computing",
+        "devops",
+        "platform engineering",
+        "architecture",
+        "data",
+        "technical talks"
+      ],
+      "location": {
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "in_person",
+      "platform": "Meetup",
+      "link": {
+        "url": "https://www.meetup.com/aws-cpt/",
+        "label": "Visit Meetup group"
+      },
+      "frequency": null,
+      "cost": "free",
+      "access": "registration",
+      "status": "listed",
+      "lastVerified": "2026-12-26",
+      "sourceUrls": [
+        "https://www.meetup.com/aws-cpt/"
+      ],
+      "relatedCommunityIds": [
+        "cape-town-future-tech-collective",
+        "developer-user-group",
+        "zatech"
+      ],
+      "note": "Events are free, but registration is required for entry. Welcomes beginners, students, career switchers and experienced cloud practitioners."
+    },
+    {
+      "id": "wills-green-walk",
+      "name": "Will's Green Walk (WGW)",
+      "category": "entrepreneurship",
+      "type": "community",
+      "description": "A weekly sunrise walk-and-talk up Lion's Head, initiated by Will Green, bringing together founders, entrepreneurs, investors, students and curious people from different backgrounds for informal conversations in nature.",
+      "tags": [
+        "hiking",
+        "walking",
+        "founders",
+        "entrepreneurship",
+        "outdoors",
+        "conversation",
+        "networking"
+      ],
+      "location": {
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "in_person",
+      "platform": "LinkedIn",
+      "link": {
+        "url": "https://za.linkedin.com/in/willgreen",
+        "label": "View organiser updates"
+      },
+      "frequency": "Fridays at 05:55 SAST; confirm before attending",
+      "cost": "unknown",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-26",
+      "sourceUrls": [
+        "https://za.linkedin.com/in/willgreen",
+        "https://willgreen.substack.com/p/100-walks-with-africas-entrepreneurial",
+        "https://www.linkedin.com/posts/willgreen_wgw-community-capetown-activity-7462749440617971712-kVCG"
+      ],
+      "relatedCommunityIds": [
+        "lean-startup-coffee",
+        "makers-founders-ct"
+      ],
+      "note": "Usual location: Lion's Head, Cape Town. Confirm the next walk and current meeting instructions with the organiser. The older publicly advertised registration shortlink could not be independently verified, so this listing links to the organiser's public updates instead."
+    }
+  ],
+  "drafts": [
+  ],
+  "archive": [
+  ]
+}
