@@ -1275,6 +1275,839 @@
         "makers-founders-ct"
       ],
       "note": "Usual location: Lion's Head, Cape Town. Confirm the next walk and current meeting instructions with the organiser. The older publicly advertised registration shortlink could not be independently verified, so this listing links to the organiser's public updates instead."
+    },
+    {
+      "id": "cape-town-silent-book-club",
+      "name": "Cape Town Silent Book Club",
+      "category": "creative",
+      "type": "community",
+      "description": "Bring your own book, read quietly alongside fellow readers and enjoy optional conversation afterwards.",
+      "tags": [
+        "reading",
+        "books",
+        "quiet shared presence",
+        "friendship"
+      ],
+      "location": {
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "in_person",
+      "platform": "Instagram",
+      "link": {
+        "url": "https://www.instagram.com/cptsilentbookclub",
+        "label": "View gatherings"
+      },
+      "frequency": "Recurring gatherings, often on weekends",
+      "cost": "free",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://www.instagram.com/cptsilentbookclub",
+        "https://cptsilentbookclub.substack.com/",
+        "https://linktr.ee/cptsilentbookclub",
+        "https://www.capetown.travel/make-your-circle-bigger-in-cape-town/"
+      ],
+      "relatedCommunityIds": [
+        "jozi-silent-book-club",
+        "shut-up-and-write-cape-town",
+        "lekker-chats"
+      ],
+      "note": "Events are free; venue purchases or travel may cost extra. Instagram access was not independently verified; see the organiser’s Substack for gatherings."
+    },
+    {
+      "id": "jozi-silent-book-club",
+      "name": "Jozi Silent Book Club",
+      "category": "creative",
+      "type": "community",
+      "description": "A relaxed reading community where people bring their own books, read together in silence and optionally socialise.",
+      "tags": [
+        "reading",
+        "books",
+        "quiet shared presence",
+        "friendship"
+      ],
+      "location": {
+        "city": "Johannesburg",
+        "region": "Gauteng",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "in_person",
+      "platform": "Instagram",
+      "link": {
+        "url": "https://www.instagram.com/jozisilentbookclub",
+        "label": "View gatherings"
+      },
+      "frequency": null,
+      "cost": "free",
+      "access": "registration",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://www.instagram.com/jozisilentbookclub",
+        "https://whatsonincapetown.com/event/jozi-silent-book-club/",
+        "https://silentbook.club/blogs/events/johannesburg-south-africa-jozi-silent-book-club"
+      ],
+      "relatedCommunityIds": [
+        "cape-town-silent-book-club",
+        "joburg-writers-collective",
+        "shut-up-and-write-online"
+      ],
+      "note": "Check current gathering dates and RSVP instructions with the organiser. Instagram and the chapter page could not be opened directly; details were corroborated by a public event directory."
+    },
+    {
+      "id": "gdg-cape-town",
+      "name": "Google Developer Groups Cape Town",
+      "category": "technology",
+      "type": "community",
+      "description": "Meet developers exploring Google technologies, mobile development, cloud computing and related tools through talks and workshops.",
+      "tags": [
+        "software development",
+        "android",
+        "firebase",
+        "google cloud",
+        "technical talks"
+      ],
+      "location": {
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "in_person",
+      "platform": "Website",
+      "link": {
+        "url": "https://gdg.community.dev/gdg-cape-town/",
+        "label": "Explore chapter"
+      },
+      "frequency": "Monthly meetings advertised; check dates",
+      "cost": "free",
+      "access": "registration",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://gdg.community.dev/gdg-cape-town/"
+      ],
+      "relatedCommunityIds": [
+        "gdg-cloud-durban",
+        "cptmsdug",
+        "aws-user-group-cape-town",
+        "cape-town-software-development-meetup"
+      ],
+      "note": "Activities are generally free; confirm registration and format for each event."
+    },
+    {
+      "id": "gdg-cloud-durban",
+      "name": "GDG Cloud Durban",
+      "category": "technology",
+      "type": "community",
+      "description": "A community of developers exploring cloud technologies, AI and practical software development through learning events and demonstrations.",
+      "tags": [
+        "software development",
+        "google cloud",
+        "artificial intelligence",
+        "workshops",
+        "peer learning"
+      ],
+      "location": {
+        "city": "Durban",
+        "region": "KwaZulu-Natal",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "in_person",
+      "platform": "Website",
+      "link": {
+        "url": "https://gdg.community.dev/gdg-cloud-durban/",
+        "label": "Explore chapter"
+      },
+      "frequency": null,
+      "cost": "unknown",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://gdg.community.dev/gdg-cloud-durban/"
+      ],
+      "relatedCommunityIds": [
+        "gdg-cape-town",
+        "aws-user-group-cape-town",
+        "datatalks-club",
+        "zatech"
+      ],
+      "note": "Check chapter announcements for event dates, venues, costs and registration."
+    },
+    {
+      "id": "ux-south-africa",
+      "name": "UX South Africa",
+      "category": "creative",
+      "type": "community",
+      "description": "A South African design community connecting people through user experience discussions, professional events and shared industry insights.",
+      "tags": [
+        "user experience",
+        "design",
+        "research",
+        "product design",
+        "professional development"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "South Africa",
+        "scope": "national"
+      },
+      "format": "hybrid",
+      "platform": "Website",
+      "link": {
+        "url": "https://uxsouthafrica.com/about",
+        "label": "Explore community"
+      },
+      "frequency": null,
+      "cost": "varies",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://uxsouthafrica.com/about",
+        "https://uxsouthafrica.com/events"
+      ],
+      "relatedCommunityIds": [
+        "fedsa",
+        "designers-unite-cape-town",
+        "south-africa-digital-accessibility-meetup",
+        "frontend-mentor"
+      ],
+      "note": "Online and in-person events are listed on the events page. The supplied About URL could not be opened directly; the public events page was checked. Check individual ticket prices."
+    },
+    {
+      "id": "fedsa",
+      "name": "Frontend Engineering and Design South Africa (FEDSA)",
+      "category": "technology",
+      "type": "organisation",
+      "description": "A nonprofit community supporting South African frontend developers and designers through knowledge-sharing and initiatives for a more accessible web.",
+      "tags": [
+        "frontend development",
+        "web design",
+        "accessibility",
+        "user experience",
+        "peer learning"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "South Africa",
+        "scope": "national"
+      },
+      "format": "hybrid",
+      "platform": "LinkedIn",
+      "link": {
+        "url": "https://www.linkedin.com/company/fedsa-community/home/",
+        "label": "Explore community"
+      },
+      "frequency": null,
+      "cost": "unknown",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://www.linkedin.com/company/fedsa-community/home/",
+        "https://www.linkedin.com/company/fedsa-community",
+        "https://fedsa.org/"
+      ],
+      "relatedCommunityIds": [
+        "ux-south-africa",
+        "designers-unite-cape-town",
+        "south-africa-digital-accessibility-meetup",
+        "frontend-mentor",
+        "wordpress-cape-town"
+      ],
+      "note": "The supplied LinkedIn home URL could not be opened directly; the public organisation profile and website confirm the community. Check announcements for event formats and access."
+    },
+    {
+      "id": "wordpress-cape-town",
+      "name": "WordPress Cape Town",
+      "category": "technology",
+      "type": "community",
+      "description": "Connect with WordPress developers, designers and publishers to share practical knowledge, discuss the web and build together.",
+      "tags": [
+        "wordpress",
+        "web development",
+        "publishing",
+        "design",
+        "open source"
+      ],
+      "location": {
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "in_person",
+      "platform": "Meetup",
+      "link": {
+        "url": "https://www.meetup.com/wordpress-cape-town/",
+        "label": "Visit Meetup group"
+      },
+      "frequency": null,
+      "cost": "unknown",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://www.meetup.com/wordpress-cape-town/"
+      ],
+      "relatedCommunityIds": [
+        "fedsa",
+        "gdg-cape-town",
+        "designers-unite-cape-town",
+        "cape-town-software-development-meetup"
+      ],
+      "note": null
+    },
+    {
+      "id": "clean-c",
+      "name": "Clean C",
+      "category": "social",
+      "type": "organisation",
+      "description": "Join other volunteers caring for Cape Town’s coastline through beach cleanups and community upliftment activities.",
+      "tags": [
+        "volunteering",
+        "environment",
+        "conservation",
+        "outdoors",
+        "community service"
+      ],
+      "location": {
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "in_person",
+      "platform": "Website",
+      "link": {
+        "url": "https://cleanc.co.za/events/",
+        "label": "Find a beach cleanup"
+      },
+      "frequency": "Most regular beach cleanups take place on the first Saturday of each month",
+      "cost": "free",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://cleanc.co.za/events/",
+        "https://cleanc.co.za/beach-clean-up/",
+        "https://cleanc.co.za/"
+      ],
+      "relatedCommunityIds": [
+        "running-late-club",
+        "wills-green-walk",
+        "lekker-chats"
+      ],
+      "note": "Locations include Blouberg, Big Bay, Melkbosstrand and other coastal areas. Check the latest event details before attending."
+    },
+    {
+      "id": "running-late-club",
+      "name": "Running Late Club",
+      "category": "social",
+      "type": "community",
+      "description": "Meet other everyday runners and build friendships through relaxed, recurring runs welcoming a range of paces.",
+      "tags": [
+        "running",
+        "outdoors",
+        "fitness",
+        "friendship",
+        "social gatherings"
+      ],
+      "location": {
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "in_person",
+      "platform": "Website",
+      "link": {
+        "url": "https://www.runninglateclub.com/pages/about-us-1",
+        "label": "Explore running club"
+      },
+      "frequency": "Wednesday evenings and Friday mornings advertised; confirm current schedule",
+      "cost": "unknown",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://www.runninglateclub.com/pages/about-us-1",
+        "https://www.capetown.travel/make-your-circle-bigger-in-cape-town/"
+      ],
+      "relatedCommunityIds": [
+        "clean-c",
+        "wills-green-walk",
+        "lekker-chats"
+      ],
+      "note": "Check club announcements for the latest routes, meeting points and participation costs."
+    },
+    {
+      "id": "table-view-toastmasters",
+      "name": "Table View Toastmasters Club",
+      "category": "learning",
+      "type": "community",
+      "description": "Develop public speaking, communication and leadership skills in a supportive local club with opportunities to practise and receive feedback.",
+      "tags": [
+        "public speaking",
+        "communication",
+        "leadership",
+        "professional development"
+      ],
+      "location": {
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "hybrid",
+      "platform": "Website",
+      "link": {
+        "url": "https://www.toastmasters.org/Find-a-Club/01052145-tableviewtoastmastersclub",
+        "label": "Visit club"
+      },
+      "frequency": "Second Tuesday and last Thursday of each month advertised",
+      "cost": "varies",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://www.toastmasters.org/Find-a-Club/01052145-tableviewtoastmastersclub"
+      ],
+      "relatedCommunityIds": [
+        "lekker-chats",
+        "tech-leadership-meetup",
+        "uct-gsb-allan-gray-centre",
+        "polyglot-club"
+      ],
+      "note": "The official listing allows online attendance. Free guest visits are advertised; membership fees may apply. Confirm the next venue and format."
+    },
+    {
+      "id": "wizards-game-room",
+      "name": "Wizards Game Room",
+      "category": "social",
+      "type": "community",
+      "description": "Meet new people over modern and classic board games at regular open game nights in Observatory.",
+      "tags": [
+        "board games",
+        "tabletop games",
+        "friendship",
+        "social gatherings"
+      ],
+      "location": {
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "in_person",
+      "platform": "Meetup",
+      "link": {
+        "url": "https://www.meetup.com/wizards-game-room/",
+        "label": "Visit Meetup group"
+      },
+      "frequency": "Friday evening board games advertised",
+      "cost": "unknown",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://www.meetup.com/wizards-game-room/"
+      ],
+      "relatedCommunityIds": [
+        "lekker-chats",
+        "cape-town-silent-book-club",
+        "running-late-club"
+      ],
+      "note": "Hosted at the Cape Town Science Centre in Observatory. Check event details and any participation costs before attending."
+    },
+    {
+      "id": "philosophy-cafe-online",
+      "name": "Philosophy Café (Online)",
+      "category": "social",
+      "type": "community",
+      "description": "Explore philosophical questions in informal, participatory online conversations with curious people from different backgrounds.",
+      "tags": [
+        "philosophy",
+        "conversation",
+        "critical thinking",
+        "intellectual curiosity"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "scope": "global"
+      },
+      "format": "online",
+      "platform": "Meetup",
+      "link": {
+        "url": "https://www.meetup.com/online-philosophical-cafe/",
+        "label": "Visit Meetup group"
+      },
+      "frequency": "Recurring virtual discussions; check dates",
+      "cost": "unknown",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://www.meetup.com/online-philosophical-cafe/"
+      ],
+      "relatedCommunityIds": [
+        "lekker-chats",
+        "table-view-toastmasters",
+        "polyglot-club",
+        "cape-town-silent-book-club"
+      ],
+      "note": "Check each event for language, time zone, registration and any fees."
+    },
+    {
+      "id": "shut-up-and-write-online",
+      "name": "Shut Up & Write! Global",
+      "category": "creative",
+      "type": "community",
+      "description": "Join free online writing sessions and make progress on your own writing projects alongside writers around the world.",
+      "tags": [
+        "writing",
+        "coworking",
+        "creative projects",
+        "quiet shared presence"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "scope": "global"
+      },
+      "format": "online",
+      "platform": "Website",
+      "link": {
+        "url": "https://www.shutupwrite.com/online-groups",
+        "label": "Find online writing sessions"
+      },
+      "frequency": "Sessions throughout the week",
+      "cost": "free",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://www.shutupwrite.com/online-groups",
+        "https://www.shutupwrite.com/faq",
+        "https://www.shutupwrite.com/"
+      ],
+      "relatedCommunityIds": [
+        "shut-up-and-write-cape-town",
+        "joburg-writers-collective",
+        "focusmate",
+        "cape-town-silent-book-club"
+      ],
+      "note": null
+    },
+    {
+      "id": "polyglot-club",
+      "name": "Polyglot Club",
+      "category": "learning",
+      "type": "community",
+      "description": "Practise languages with other learners, exchange knowledge, find conversation partners and discover language exchange events.",
+      "tags": [
+        "language learning",
+        "conversation",
+        "cultural exchange",
+        "peer learning"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "scope": "global"
+      },
+      "format": "hybrid",
+      "platform": "Website",
+      "link": {
+        "url": "https://polyglotclub.com/how-it-works",
+        "label": "Explore language exchange"
+      },
+      "frequency": null,
+      "cost": "varies",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://polyglotclub.com/how-it-works",
+        "https://polyglotclub.com/world",
+        "https://polyglotclub.com/help/polyglot-club/free"
+      ],
+      "relatedCommunityIds": [
+        "philosophy-cafe-online",
+        "table-view-toastmasters",
+        "lekker-chats"
+      ],
+      "note": "Core language exchange features are free; some events or optional membership benefits may cost money. Online and local in-person options vary."
+    },
+    {
+      "id": "focusmate",
+      "name": "Focusmate",
+      "category": "coworking",
+      "type": "ecosystem_resource",
+      "description": "Find a virtual coworking partner and work on your own tasks during a shared video session.",
+      "tags": [
+        "coworking",
+        "focus",
+        "body doubling",
+        "accountability",
+        "shared presence"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "scope": "global"
+      },
+      "format": "online",
+      "platform": "Website",
+      "link": {
+        "url": "https://www.focusmate.com/",
+        "label": "Explore virtual coworking"
+      },
+      "frequency": "On-demand scheduled sessions",
+      "cost": "varies",
+      "access": "registration",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://www.focusmate.com/",
+        "https://www.focusmate.com/faq/"
+      ],
+      "relatedCommunityIds": [
+        "shut-up-and-write-online",
+        "makers-founders-ct",
+        "sloane-connect-cape-town"
+      ],
+      "note": "Up to three free sessions per week are advertised, with paid options for more sessions. Camera participation is required. This is paired coworking rather than a recurring group meetup."
+    },
+    {
+      "id": "recurse-center",
+      "name": "Recurse Center",
+      "category": "learning",
+      "type": "community",
+      "description": "A free, self-directed programming retreat where programmers work on projects, collaborate and learn from one another.",
+      "tags": [
+        "software development",
+        "peer learning",
+        "pair programming",
+        "open source",
+        "creative coding"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "scope": "global"
+      },
+      "format": "hybrid",
+      "platform": "Website",
+      "link": {
+        "url": "https://www.recurse.com/",
+        "label": "Explore the retreat"
+      },
+      "frequency": "Scheduled retreat batches",
+      "cost": "free",
+      "access": "application_or_contact",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://www.recurse.com/",
+        "https://www.recurse.com/about",
+        "https://www.recurse.com/faq"
+      ],
+      "relatedCommunityIds": [
+        "datatalks-club",
+        "the-odin-project",
+        "freecodecamp-community",
+        "cape-town-software-development-meetup"
+      ],
+      "note": "Application required. Participants can attend in New York or remotely. The retreat requires programming experience and a substantial full-time commitment during core hours; travel and living costs are separate."
+    },
+    {
+      "id": "datatalks-club",
+      "name": "DataTalks.Club",
+      "category": "learning",
+      "type": "community",
+      "description": "Learn data engineering, machine learning and AI through free community-driven courses, shared projects and discussions with other learners.",
+      "tags": [
+        "data engineering",
+        "machine learning",
+        "artificial intelligence",
+        "cohort learning",
+        "slack"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "scope": "global"
+      },
+      "format": "online",
+      "platform": "Website",
+      "link": {
+        "url": "https://datatalks.club/",
+        "label": "Explore courses and Slack community"
+      },
+      "frequency": "Scheduled course cohorts and ongoing Slack discussions",
+      "cost": "free",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://datatalks.club/",
+        "https://datatalks.club/courses",
+        "https://datatalks.club/about"
+      ],
+      "relatedCommunityIds": [
+        "gdg-cape-town",
+        "gdg-cloud-durban",
+        "recurse-center",
+        "freecodecamp-community"
+      ],
+      "note": "Courses and community access are free; optional computing resources may incur external costs."
+    },
+    {
+      "id": "frontend-mentor",
+      "name": "Frontend Mentor",
+      "category": "learning",
+      "type": "community",
+      "description": "Practise frontend development through realistic projects, share your work and exchange feedback with other developers in Discord.",
+      "tags": [
+        "frontend development",
+        "web design",
+        "coding challenges",
+        "peer feedback",
+        "discord"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "scope": "global"
+      },
+      "format": "online",
+      "platform": "Website",
+      "link": {
+        "url": "https://www.frontendmentor.io/community",
+        "label": "Explore developer community"
+      },
+      "frequency": null,
+      "cost": "varies",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://www.frontendmentor.io/community",
+        "https://www.frontendmentor.io/contact",
+        "https://discord.com/servers/824970620529279006"
+      ],
+      "relatedCommunityIds": [
+        "fedsa",
+        "ux-south-africa",
+        "the-odin-project",
+        "freecodecamp-community"
+      ],
+      "note": "Community access and some challenges are free; premium challenges and features are available."
+    },
+    {
+      "id": "the-odin-project",
+      "name": "The Odin Project",
+      "category": "learning",
+      "type": "community",
+      "description": "Learn web development through a free open-source curriculum and collaborate with fellow learners in its Discord community.",
+      "tags": [
+        "web development",
+        "software development",
+        "open source",
+        "peer learning",
+        "discord"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "scope": "global"
+      },
+      "format": "online",
+      "platform": "Website",
+      "link": {
+        "url": "https://www.theodinproject.com/about",
+        "label": "Explore project and community"
+      },
+      "frequency": null,
+      "cost": "free",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://www.theodinproject.com/about",
+        "https://www.theodinproject.com/community"
+      ],
+      "relatedCommunityIds": [
+        "frontend-mentor",
+        "freecodecamp-community",
+        "recurse-center",
+        "fedsa"
+      ],
+      "note": null
+    },
+    {
+      "id": "freecodecamp-community",
+      "name": "freeCodeCamp Community",
+      "category": "learning",
+      "type": "community",
+      "description": "Connect with other coding learners, ask programming questions, share projects and support one another through the forum and Discord.",
+      "tags": [
+        "software development",
+        "coding",
+        "open source",
+        "peer learning",
+        "forum",
+        "discord"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "scope": "global"
+      },
+      "format": "online",
+      "platform": "Forum",
+      "link": {
+        "url": "https://forum.freecodecamp.org/",
+        "label": "Visit community forum"
+      },
+      "frequency": null,
+      "cost": "free",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://forum.freecodecamp.org/",
+        "https://www.freecodecamp.org/news/how-to-join-the-freecodecamp-discord-server-and-chat-with-fellow-campers",
+        "https://discord.com/servers/692816967895220344"
+      ],
+      "relatedCommunityIds": [
+        "the-odin-project",
+        "frontend-mentor",
+        "datatalks-club",
+        "recurse-center"
+      ],
+      "note": null
     }
   ],
   "drafts": [
