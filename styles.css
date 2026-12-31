@@ -124,6 +124,14 @@ img { display: block; max-width: 100%; }
   flex: 0 0 auto;
 }
 
+#disclaimer {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: .82rem;
+  line-height: 1.4;
+  font-style: italic;
+}
+
 /* Search and filters */
 .directory { scroll-margin-top: 20px; padding-bottom: 52px; }
 .filter-panel {
