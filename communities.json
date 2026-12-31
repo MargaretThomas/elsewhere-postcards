@@ -2108,6 +2108,982 @@
         "recurse-center"
       ],
       "note": null
+    }, 
+    {
+      "id": "founders-and-friends",
+      "name": "Founders & Friends",
+      "category": "entrepreneurship",
+      "type": "community",
+      "description": "Informal founder-hosted socials for founders, builders and friends to meet, exchange ideas and build lasting connections.",
+      "tags": [
+        "founders",
+        "networking",
+        "startups",
+        "social gatherings",
+        "peer support"
+      ],
+      "location": {
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "in_person",
+      "platform": "Luma",
+      "link": {
+        "url": "https://luma.com/founders-friends",
+        "label": "View gatherings"
+      },
+      "frequency": null,
+      "cost": "unknown",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://luma.com/founders-friends",
+        "https://founders-friends.com/"
+      ],
+      "relatedCommunityIds": [
+        "makers-founders-ct",
+        "founders-running-club",
+        "startup-grind-cape-town",
+        "the-creator-club-cape-town"
+      ],
+      "note": "Check the event calendar for dates, locations, registration and costs."
+    },
+    {
+      "id": "founders-running-club",
+      "name": "Founders Running Club",
+      "category": "entrepreneurship",
+      "type": "community",
+      "description": "An international community combining running and networking for founders, creators, investors and operators.",
+      "tags": [
+        "running",
+        "founders",
+        "networking",
+        "outdoors",
+        "social gatherings"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "scope": "global"
+      },
+      "format": "in_person",
+      "platform": "Website",
+      "link": {
+        "url": "https://foundersrc.com/",
+        "label": "Find a local chapter"
+      },
+      "frequency": "Weekly gatherings in many chapters; local schedules vary",
+      "cost": "unknown",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://foundersrc.com/",
+        "https://foundersrc.com/communities"
+      ],
+      "relatedCommunityIds": [
+        "founders-and-friends",
+        "running-late-club",
+        "parkrun",
+        "wills-green-walk"
+      ],
+      "note": "Cape Town is among the listed chapters. Confirm each local chapter’s meeting schedule, pace and access requirements."
+    },
+    {
+      "id": "the-creator-club-cape-town",
+      "name": "The Creator Club Cape Town",
+      "category": "creative",
+      "type": "community",
+      "description": "Meet people building businesses, brands, studios and creative side projects through gatherings featuring candid stories from local creators.",
+      "tags": [
+        "creators",
+        "creative business",
+        "entrepreneurship",
+        "storytelling",
+        "networking"
+      ],
+      "location": {
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "in_person",
+      "platform": "Luma",
+      "link": {
+        "url": "https://luma.com/thecreatorclubcapetown",
+        "label": "View gatherings"
+      },
+      "frequency": null,
+      "cost": "varies",
+      "access": "registration",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://luma.com/thecreatorclubcapetown",
+        "https://luma.com/ljba224b"
+      ],
+      "relatedCommunityIds": [
+        "founders-and-friends",
+        "makers-founders-ct",
+        "designers-unite-cape-town",
+        "candid-collab"
+      ],
+      "note": "The launch gathering was ticketed; check the calendar for future events and prices."
+    },
+    {
+      "id": "full-circle-community",
+      "name": "Full Circle",
+      "category": "social",
+      "type": "community",
+      "description": "A Cape Town women’s community bringing people together offline to make friends and try new experiences.",
+      "tags": [
+        "women",
+        "friendship",
+        "social gatherings",
+        "new experiences"
+      ],
+      "location": {
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "in_person",
+      "platform": "Luma",
+      "link": {
+        "url": "https://luma.com/fullcirclecommunity",
+        "label": "View gatherings"
+      },
+      "frequency": null,
+      "cost": "unknown",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://luma.com/fullcirclecommunity"
+      ],
+      "relatedCommunityIds": [
+        "socially-gathering",
+        "cape-town-silent-book-club",
+        "lekker-chats",
+        "parkrun"
+      ],
+      "note": "Check the organiser’s calendar for new events, participation requirements and ticket prices."
+    },
+    {
+      "id": "claude-community",
+      "name": "Claude Community",
+      "category": "technology",
+      "type": "community",
+      "description": "Meet people building with Claude through ambassador-led gatherings, workshops, hackathons and shared AI projects.",
+      "tags": [
+        "artificial intelligence",
+        "claude",
+        "software development",
+        "workshops",
+        "hackathons",
+        "peer learning"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "scope": "global"
+      },
+      "format": "hybrid",
+      "platform": "Website",
+      "link": {
+        "url": "https://claude.com/community",
+        "label": "Explore community events"
+      },
+      "frequency": null,
+      "cost": "unknown",
+      "access": "registration",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://claude.com/community",
+        "https://claude.com/community/ambassadors",
+        "https://luma.com/claudecommunity"
+      ],
+      "relatedCommunityIds": [
+        "ai-tinkerers-cape-town",
+        "the-ai-collective-south-africa",
+        "build-club",
+        "datatalks-club"
+      ],
+      "note": "Public events and ambassador programmes have different participation requirements. Confirm event format and any fees."
+    },
+    {
+      "id": "candid-collab",
+      "name": "Candid Collab",
+      "category": "entrepreneurship",
+      "type": "community",
+      "description": "A community for solopreneurs and founders building businesses around their communities, with peer support, practical workshops and shared systems.",
+      "tags": [
+        "solopreneurs",
+        "founders",
+        "community building",
+        "business systems",
+        "notion"
+      ],
+      "location": {
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "hybrid",
+      "platform": "Luma",
+      "link": {
+        "url": "https://luma.com/candid",
+        "label": "Explore community"
+      },
+      "frequency": null,
+      "cost": "varies",
+      "access": "application_or_contact",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://luma.com/candid",
+        "https://luma.com/i41hd435"
+      ],
+      "relatedCommunityIds": [
+        "the-creator-club-cape-town",
+        "founders-and-friends",
+        "founder-nation",
+        "lean-startup-coffee"
+      ],
+      "note": "Has hosted events in Century City and offers online community support. Some groups require approval; check individual events and services for costs."
+    },
+    {
+      "id": "design-buddies",
+      "name": "Design Buddies",
+      "category": "creative",
+      "type": "community",
+      "description": "An international design community offering peer feedback, design challenges, learning programmes, events and opportunities to meet fellow designers.",
+      "tags": [
+        "design",
+        "user experience",
+        "product design",
+        "discord",
+        "peer feedback",
+        "career development"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "scope": "global"
+      },
+      "format": "hybrid",
+      "platform": "Website",
+      "link": {
+        "url": "https://www.designbuddies.community/",
+        "label": "Explore community and Discord"
+      },
+      "frequency": null,
+      "cost": "free",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://www.designbuddies.community/",
+        "https://luma.com/design"
+      ],
+      "relatedCommunityIds": [
+        "designers-unite-cape-town",
+        "ux-south-africa",
+        "frontend-mentor",
+        "cape-town-product-meetup"
+      ],
+      "note": "Community programmes are advertised as free; separate coaching or other optional services may have fees."
+    },
+    {
+      "id": "unicorn-embassy",
+      "name": "Unicorn Embassy",
+      "category": "entrepreneurship",
+      "type": "community",
+      "description": "An international network of founders, investors and builders offering local meetups, online pitch sessions and curated startup connections.",
+      "tags": [
+        "founders",
+        "investors",
+        "pitching",
+        "startups",
+        "networking"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "scope": "global"
+      },
+      "format": "hybrid",
+      "platform": "Website",
+      "link": {
+        "url": "https://unicornembassy.com/en",
+        "label": "Explore founder network"
+      },
+      "frequency": "Monthly online sessions advertised; chapter events vary",
+      "cost": "free",
+      "access": "application_or_contact",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://unicornembassy.com/en",
+        "https://unicornembassy.com/en/community",
+        "https://unicornembassy.com/en/events"
+      ],
+      "relatedCommunityIds": [
+        "founder-nation",
+        "startup-grind-cape-town",
+        "founders-and-friends",
+        "the-founder-collab"
+      ],
+      "note": "Community membership is advertised as free and requires an application; pitching and some gatherings are selectively curated."
+    },
+    {
+      "id": "founder-nation",
+      "name": "Founder Nation",
+      "category": "entrepreneurship",
+      "type": "community",
+      "description": "A founder peer community offering business masterclasses, shared coworking sessions and practical discussions about growing companies.",
+      "tags": [
+        "founders",
+        "peer learning",
+        "coworking",
+        "business growth",
+        "fundraising"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "scope": "global"
+      },
+      "format": "hybrid",
+      "platform": "Luma",
+      "link": {
+        "url": "https://luma.com/founder_nation",
+        "label": "Explore community events"
+      },
+      "frequency": null,
+      "cost": "varies",
+      "access": "registration",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://luma.com/founder_nation"
+      ],
+      "relatedCommunityIds": [
+        "unicorn-embassy",
+        "candid-collab",
+        "the-founder-collab",
+        "startup-grind-cape-town"
+      ],
+      "note": "In-person gatherings are advertised in London, alongside online sessions. The event calendar advertises a free first-time option; check ongoing membership and event access."
+    },
+    {
+      "id": "build-club",
+      "name": "Build Club",
+      "category": "technology",
+      "type": "community",
+      "description": "An international AI builder community connecting people through practical workshops, collaborative projects, meetups and build challenges.",
+      "tags": [
+        "artificial intelligence",
+        "software development",
+        "builders",
+        "workshops",
+        "hackathons"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "scope": "global"
+      },
+      "format": "hybrid",
+      "platform": "Luma",
+      "link": {
+        "url": "https://luma.com/buildercommunityanz",
+        "label": "Explore AI events"
+      },
+      "frequency": null,
+      "cost": "varies",
+      "access": "registration",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://luma.com/buildercommunityanz"
+      ],
+      "relatedCommunityIds": [
+        "claude-community",
+        "ai-tinkerers-cape-town",
+        "the-ai-collective-south-africa",
+        "datatalks-club"
+      ],
+      "note": "Activities include local and online events; some events are ticketed. Check local availability."
+    },
+    {
+      "id": "the-ai-collective-south-africa",
+      "name": "The AI Collective South Africa",
+      "category": "technology",
+      "type": "community",
+      "description": "The South African chapter of a global nonprofit AI community, bringing together practitioners and curious people for discussions and learning events.",
+      "tags": [
+        "artificial intelligence",
+        "machine learning",
+        "technology",
+        "technical talks",
+        "networking"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "South Africa",
+        "scope": "national"
+      },
+      "format": "in_person",
+      "platform": "LinkedIn",
+      "link": {
+        "url": "https://www.linkedin.com/company/the-ai-collective-south-africa/home/",
+        "label": "Explore chapter"
+      },
+      "frequency": null,
+      "cost": "unknown",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://www.linkedin.com/company/the-ai-collective-south-africa/home/",
+        "https://za.linkedin.com/company/the-ai-collective-south-africa",
+        "https://www.aicollective.com/"
+      ],
+      "relatedCommunityIds": [
+        "claude-community",
+        "ai-tinkerers-cape-town",
+        "cape-town-future-tech-collective",
+        "build-club"
+      ],
+      "note": "The public LinkedIn profile describes activity in Cape Town and Johannesburg, with a Pretoria event also advertised. Check local announcements for formats and costs."
+    },
+    {
+      "id": "socially-gathering",
+      "name": "Socially Gathering",
+      "category": "social",
+      "type": "community",
+      "description": "A women’s community connecting people through walks, dinners, workshops and other shared experiences in South Africa and beyond.",
+      "tags": [
+        "women",
+        "friendship",
+        "walking",
+        "social gatherings",
+        "personal development"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "scope": "global"
+      },
+      "format": "in_person",
+      "platform": "Website",
+      "link": {
+        "url": "https://www.sociallygathering.com/events",
+        "label": "Find gatherings"
+      },
+      "frequency": null,
+      "cost": "varies",
+      "access": "registration",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://www.sociallygathering.com/events",
+        "https://www.sociallygathering.com/events-1/park-walk-cpt-4"
+      ],
+      "relatedCommunityIds": [
+        "full-circle-community",
+        "parkrun",
+        "cape-town-silent-book-club",
+        "lekker-chats"
+      ],
+      "note": "The events page includes Cape Town, Johannesburg and London gatherings. Some walks are free and for women aged 18 or older; other events may be ticketed."
+    },
+    {
+      "id": "the-lekker-network",
+      "name": "The Lekker Network",
+      "category": "entrepreneurship",
+      "type": "community",
+      "description": "A curated global professional network connecting South Africans and people with ties to the country through business introductions, events and shared resources.",
+      "tags": [
+        "entrepreneurs",
+        "south african diaspora",
+        "business networking",
+        "leadership",
+        "whatsapp"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "scope": "global"
+      },
+      "format": "hybrid",
+      "platform": "Website",
+      "link": {
+        "url": "https://thelekkernetwork.com/",
+        "label": "Explore membership"
+      },
+      "frequency": null,
+      "cost": "varies",
+      "access": "application_or_contact",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://thelekkernetwork.com/",
+        "https://thelekkernetwork.com/memberships/",
+        "https://thelekkernetwork.com/request-to-join/"
+      ],
+      "relatedCommunityIds": [
+        "founders-and-friends",
+        "the-founder-collab",
+        "startup-club-za",
+        "connective-community-events"
+      ],
+      "note": "Paid membership with an application and vetting process. Check current fees and eligibility on the membership page."
+    },
+    {
+      "id": "darkies-in-tech",
+      "name": "Darkies in Tech",
+      "category": "entrepreneurship",
+      "type": "organisation",
+      "description": "A South African nonprofit network supporting founders, investors and ecosystem builders of colour with connections, resources and startup development opportunities.",
+      "tags": [
+        "founders of colour",
+        "technology",
+        "startups",
+        "inclusion",
+        "entrepreneurship",
+        "investors"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "South Africa",
+        "scope": "national"
+      },
+      "format": "online",
+      "platform": "Website",
+      "link": {
+        "url": "https://www.darkiesintech.com/home",
+        "label": "Explore memberships and programmes"
+      },
+      "frequency": null,
+      "cost": "unknown",
+      "access": "application_or_contact",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://www.darkiesintech.com/home",
+        "https://www.darkiesintech.com/about-us",
+        "https://www.darkiesintech.com/memberships"
+      ],
+      "relatedCommunityIds": [
+        "startup-club-za",
+        "the-founder-collab",
+        "uvu-africa",
+        "22-on-sloane"
+      ],
+      "note": "Membership is selective and intended for people of colour working in the South African tech startup ecosystem. Review application criteria and fees for specific programmes."
+    },
+    {
+      "id": "injini-edtech-ecosystem",
+      "name": "Injini EdTech Ecosystem",
+      "category": "entrepreneurship",
+      "type": "ecosystem_resource",
+      "description": "An African education innovation ecosystem connecting EdTech stakeholders through events, workshops, courses and startup support.",
+      "tags": [
+        "edtech",
+        "education",
+        "african innovation",
+        "startups",
+        "workshops",
+        "hackathons"
+      ],
+      "location": {
+        "city": null,
+        "region": "Africa",
+        "country": null,
+        "scope": "global"
+      },
+      "format": "hybrid",
+      "platform": "Website",
+      "link": {
+        "url": "https://www.injini.africa/edtech-ecosystem-development",
+        "label": "Explore ecosystem and events"
+      },
+      "frequency": null,
+      "cost": "varies",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://www.injini.africa/edtech-ecosystem-development",
+        "https://www.injini.africa/"
+      ],
+      "relatedCommunityIds": [
+        "uvu-africa",
+        "22-on-sloane",
+        "startup-club-za",
+        "south-africa-digital-accessibility-meetup"
+      ],
+      "note": "Africa-wide focus, rather than worldwide operations; the global scope value accommodates cross-border discovery in the current schema. Check eligibility, pricing and dates for individual programmes."
+    },
+    {
+      "id": "the-founder-collab",
+      "name": "The Founder Collab (The Open Letter)",
+      "category": "entrepreneurship",
+      "type": "community",
+      "description": "A South African founder community for peer advice, practical startup resources, networking and curated founder events.",
+      "tags": [
+        "founders",
+        "startups",
+        "peer support",
+        "business growth",
+        "networking"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "South Africa",
+        "scope": "national"
+      },
+      "format": "hybrid",
+      "platform": "Website",
+      "link": {
+        "url": "https://theopenletter.io/",
+        "label": "Explore The Open Letter"
+      },
+      "frequency": null,
+      "cost": "varies",
+      "access": "application_or_contact",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://theopenletter.io/",
+        "https://stack.theopenletter.io/partners/the-founder-collab",
+        "https://theopenletter.io/p/sa-startup-collab"
+      ],
+      "relatedCommunityIds": [
+        "startup-club-za",
+        "founders-and-friends",
+        "founder-nation",
+        "the-lekker-network"
+      ],
+      "note": "Previously referred to as The Open Collab in The Open Letter. The current directory describes The Founder Collab as paid; consult membership information for access and fees."
+    },
+    {
+      "id": "cape-town-product-meetup",
+      "name": "Cape Town Product Meetup",
+      "category": "technology",
+      "type": "community",
+      "description": "A gathering for product managers, product owners, strategists and other product-minded people to exchange lessons and discuss building useful products.",
+      "tags": [
+        "product management",
+        "product strategy",
+        "user experience",
+        "software development",
+        "networking"
+      ],
+      "location": {
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "in_person",
+      "platform": "LinkedIn",
+      "link": {
+        "url": "https://www.linkedin.com/company/cape-town-product-meetup/home/",
+        "label": "Explore meetup"
+      },
+      "frequency": null,
+      "cost": "unknown",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://www.linkedin.com/company/cape-town-product-meetup/home/",
+        "https://za.linkedin.com/company/cape-town-product-meetup",
+        "https://www.meetup.com/cape-town-product-managers-meetup/"
+      ],
+      "relatedCommunityIds": [
+        "scrum-user-group-south-africa",
+        "ux-south-africa",
+        "tech-leadership-meetup",
+        "design-buddies"
+      ],
+      "note": "The public Meetup group lists events and registration details. Check the latest event for costs and venue."
+    },
+    {
+      "id": "scrum-user-group-south-africa",
+      "name": "Scrum User Group South Africa (SUGSA)",
+      "category": "learning",
+      "type": "community",
+      "description": "A South African community sharing practical approaches to agile delivery through talks, workshops and networking for practitioners of all experience levels.",
+      "tags": [
+        "agile",
+        "scrum",
+        "software development",
+        "product management",
+        "peer learning"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "South Africa",
+        "scope": "national"
+      },
+      "format": "in_person",
+      "platform": "Website",
+      "link": {
+        "url": "https://sugsa.org.za/",
+        "label": "Explore meetups"
+      },
+      "frequency": "Monthly meetups advertised; check chapter schedules",
+      "cost": "free",
+      "access": "registration",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://sugsa.org.za/",
+        "https://sugsa.org.za/events-overview/"
+      ],
+      "relatedCommunityIds": [
+        "cape-town-product-meetup",
+        "tech-leadership-meetup",
+        "cape-town-software-development-meetup",
+        "developer-user-group"
+      ],
+      "note": "Regular meetups are advertised as free; separate conferences or special events may have different fees."
+    },
+    {
+      "id": "connective-community-events",
+      "name": "Connective Community Events",
+      "category": "technology",
+      "type": "community",
+      "description": "A curated professional community for senior technology and business leaders, offering invitation-only conversations and structured networking.",
+      "tags": [
+        "technology leadership",
+        "business leadership",
+        "professional networking",
+        "senior professionals",
+        "women in technology"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "South Africa",
+        "scope": "national"
+      },
+      "format": "in_person",
+      "platform": "LinkedIn",
+      "link": {
+        "url": "https://www.linkedin.com/company/connective-sa/home/",
+        "label": "Explore community"
+      },
+      "frequency": null,
+      "cost": "free",
+      "access": "application_or_contact",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://www.linkedin.com/company/connective-sa/home/",
+        "https://za.linkedin.com/company/connective-sa",
+        "https://connective.africa/",
+        "https://connective.africa/privacy"
+      ],
+      "relatedCommunityIds": [
+        "tech-leadership-meetup",
+        "the-lekker-network",
+        "the-ai-collective-south-africa",
+        "cape-town-product-meetup"
+      ],
+      "note": "Community participation is advertised as free; events are curated and invitation-only with specific seniority or role requirements."
+    },
+    {
+      "id": "startup-grind-cape-town",
+      "name": "Startup Grind Cape Town",
+      "category": "entrepreneurship",
+      "type": "community",
+      "description": "A local chapter of the international startup network where entrepreneurs can learn from founders, meet peers and connect with potential mentors and investors.",
+      "tags": [
+        "startups",
+        "founders",
+        "investors",
+        "mentoring",
+        "networking"
+      ],
+      "location": {
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "hybrid",
+      "platform": "Website",
+      "link": {
+        "url": "https://www.startupgrind.com/cape-town/",
+        "label": "Explore chapter"
+      },
+      "frequency": "Monthly meetups advertised; check event calendar",
+      "cost": "varies",
+      "access": "registration",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://www.startupgrind.com/cape-town/"
+      ],
+      "relatedCommunityIds": [
+        "founders-and-friends",
+        "makers-founders-ct",
+        "startup-club-za",
+        "unicorn-embassy"
+      ],
+      "note": "Check individual event listings for format, venues and ticket requirements."
+    },
+    {
+      "id": "meridian-hiking-club",
+      "name": "Meridian Hiking Club",
+      "category": "social",
+      "type": "community",
+      "description": "A Cape Town hiking club bringing people together for group hikes and outdoor adventures across the region.",
+      "tags": [
+        "hiking",
+        "outdoors",
+        "nature",
+        "friendship",
+        "fitness"
+      ],
+      "location": {
+        "city": "Cape Town",
+        "region": "Western Cape",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "in_person",
+      "platform": "Website",
+      "link": {
+        "url": "https://www.meridian-hiking.org.za/",
+        "label": "Explore hikes and membership"
+      },
+      "frequency": null,
+      "cost": "varies",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://www.meridian-hiking.org.za/"
+      ],
+      "relatedCommunityIds": [
+        "johannesburg-hiking-club",
+        "wills-green-walk",
+        "clean-c",
+        "parkrun"
+      ],
+      "note": "Hikes are advertised on Meetup; membership applications are available. Confirm guest access, fees, route difficulty and required equipment before attending."
+    },
+    {
+      "id": "johannesburg-hiking-club",
+      "name": "Johannesburg Hiking Club",
+      "category": "social",
+      "type": "community",
+      "description": "A volunteer-run hiking club exploring South African trails and mountains through organised hikes and camping gatherings.",
+      "tags": [
+        "hiking",
+        "outdoors",
+        "camping",
+        "nature",
+        "friendship"
+      ],
+      "location": {
+        "city": "Johannesburg",
+        "region": "Gauteng",
+        "country": "South Africa",
+        "scope": "local"
+      },
+      "format": "in_person",
+      "platform": "Website",
+      "link": {
+        "url": "https://www.jhbhiking.co.za/",
+        "label": "Explore hikes and membership"
+      },
+      "frequency": null,
+      "cost": "varies",
+      "access": "check_requirements",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://www.jhbhiking.co.za/",
+        "https://www.jhbhiking.co.za/about"
+      ],
+      "relatedCommunityIds": [
+        "meridian-hiking-club",
+        "parkrun",
+        "running-late-club",
+        "wills-green-walk"
+      ],
+      "note": "Membership and some camping activities have access requirements; check current guest policies, fees, hike difficulty and required equipment."
+    },
+    {
+      "id": "parkrun",
+      "name": "parkrun",
+      "category": "social",
+      "type": "event_series",
+      "description": "Free, volunteer-led community events where people can walk, jog, run, volunteer or cheer others on at local 5 km gatherings.",
+      "tags": [
+        "walking",
+        "running",
+        "volunteering",
+        "outdoors",
+        "friendship",
+        "fitness"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null,
+        "scope": "global"
+      },
+      "format": "in_person",
+      "platform": "Website",
+      "link": {
+        "url": "https://www.parkrun.com/",
+        "label": "Find a local parkrun"
+      },
+      "frequency": "Weekly Saturday 5 km events; check local calendars",
+      "cost": "free",
+      "access": "registration",
+      "status": "listed",
+      "lastVerified": "2026-12-31",
+      "sourceUrls": [
+        "https://www.parkrun.com/",
+        "https://magazine.parkrun.com/about/",
+        "https://www.parkrun.co.za/"
+      ],
+      "relatedCommunityIds": [
+        "founders-running-club",
+        "running-late-club",
+        "meridian-hiking-club",
+        "johannesburg-hiking-club",
+        "socially-gathering"
+      ],
+      "note": "Register once to get a barcode. Local events may be cancelled or rescheduled; check the event page before going."
     }
   ],
   "drafts": [
